@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrueURL — Destek &amp; SSS / Support &amp; FAQ</title>
+  <meta name="description" content="TrueURL Destek, kurulum rehberi ve sıkça sorulan sorular." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="TrueURL Logo" />
+        <span>TrueURL</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" class="lang-tr">Ana Sayfa</a>
+        <a href="index.html" class="lang-en">Home</a>
+        <a href="privacy.html" class="lang-tr">Gizlilik</a>
+        <a href="privacy.html" class="lang-en">Privacy</a>
+        <a href="support.html" class="active lang-tr">Destek</a>
+        <a href="support.html" class="active lang-en">Support</a>
+        <a href="terms.html" class="lang-tr">Koşullar</a>
+        <a href="terms.html" class="lang-en">Terms</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-set-lang="tr">TR</button>
+        <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="doc-page">
+    <div class="container">
+      <!-- TURKISH SUPPORT -->
+      <article class="doc-card lang-tr">
+        <h1>Destek &amp; Sıkça Sorulan Sorular</h1>
+        <div class="doc-meta">
+          Uygulama: <strong>TrueURL</strong> • Teknik Destek &amp; Geri Bildirim:
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>
+        </div>
+
+        <div class="callout-safe">
+          <strong>Doğrudan İletişim:</strong> Hata bildirimi, yeni şüpheli alan adı/kısaltıcı önerisi
+          veya tüm destek talepleriniz için bize
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> adresinden ulaşabilirsiniz.
+        </div>
+
+        <h2>Sıkça Sorulan Sorular</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>TrueURL gerçekten internet olmadan mı çalışıyor?</h3>
+            <p>
+              Evet. Tüm URL çözümleme, Punycode/Homograph, <code>@</code> tuzağı, IP/port, marka taklidi
+              ve Base64 çözme işlemleri telefonunuzda %100 çevrimdışı çalışır. Uçak modunda dahi aynı hızda
+              analiz yapabilirsiniz.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Android'de linke tıklayınca TrueURL'nin otomatik açılması nasıl ayarlanır?</h3>
+            <p>
+              Cihazınızda <strong>Ayarlar → Uygulamalar → Varsayılan Uygulamalar → Tarayıcı Uygulaması</strong>
+              bölümünden <strong>TrueURL</strong>'yi seçebilirsiniz. Ayrıca WhatsApp veya SMS mesajlarında
+              <strong>Paylaş → TrueURL</strong> yolunu da kullanabilirsiniz.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>iOS'ta hızlı tarama nasıl kullanılır?</h3>
+            <p>
+              Herhangi bir linki veya SMS mesajını kopyalayıp TrueURL'yi açtığınızda üstte tek dokunuşluk
+              tarama şeridi görünür. Ayrıca Apple Kestirmeler (Shortcuts) içinde
+              <code>trueurl://guard?url=</code> bağlantısıyla tek dokunuşla analiz başlatabilirsiniz.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>WHOIS, SSL ve VirusTotal butonları ne yapar?</h3>
+            <p>
+              TrueURL arka planda internete bağlanmaz. Bu butonlara yalnızca siz dokunduğunuzda, şüpheli
+              siteyi açmadan doğrudan güvenilir sorgu servisinin sayfasını cihaz tarayıcınızda açarak alan
+              adının sahiplik ve sertifika geçmişini incelemenizi sağlar.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Tarama geçmişimi nasıl silebilirim?</h3>
+            <p>
+              Alt menüdeki <strong>Geçmiş</strong> sekmesine girip sağ üstteki <strong>"Geçmişi Temizle"</strong>
+              butonuna basarak cihazınızda kayıtlı tüm taramaları tek dokunuşla kalıcı olarak silebilirsiniz.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ENGLISH SUPPORT -->
+      <article class="doc-card lang-en">
+        <h1>Support &amp; Frequently Asked Questions</h1>
+        <div class="doc-meta">
+          App: <strong>TrueURL</strong> • Support &amp; Feedback:
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>
+        </div>
+
+        <div class="callout-safe">
+          <strong>Direct Contact:</strong> For bug reports, feature suggestions, or help with TrueURL,
+          email us directly at <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>.
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Does TrueURL really work without an internet connection?</h3>
+            <p>
+              Yes. All URL parsing, Punycode/Homograph checks, <code>@</code>-trap detection, IP/port
+              inspection, brand impersonation checks, and Base64 redirect decoding run 100% locally on
+              your device — even in Airplane Mode.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>How do I enable pre-click Link Guard on Android?</h3>
+            <p>
+              Open <strong>Settings → Apps → Default Apps → Browser App</strong> and choose
+              <strong>TrueURL</strong>. You can also send any SMS or WhatsApp message directly to TrueURL
+              via <strong>Share → TrueURL</strong>.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>How do I scan links quickly on iOS?</h3>
+            <p>
+              Copy any link or message and switch to TrueURL to trigger the one-tap clipboard scan banner.
+              You can also invoke instant checks via Apple Shortcuts using the
+              <code>trueurl://guard?url=</code> deep link.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>How do the WHOIS, SSL, and VirusTotal buttons work?</h3>
+            <p>
+              TrueURL never connects to the internet automatically. Only when you tap one of these lookup
+              chips does your device browser open the third-party domain lookup page — without ever
+              visiting the suspicious link itself.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>How do I delete my scan history?</h3>
+            <p>
+              Open the <strong>History</strong> tab and tap <strong>"Clear History"</strong> to permanently
+              erase all locally saved scan records from your device in one tap.
+            </p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        © 2026 TrueURL • <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" class="lang-tr">Ana Sayfa</a>
+        <a href="index.html" class="lang-en">Home</a>
+        <a href="privacy.html" class="lang-tr">Gizlilik Politikası</a>
+        <a href="privacy.html" class="lang-en">Privacy Policy</a>
+        <a href="support.html" class="lang-tr">Destek &amp; SSS</a>
+        <a href="support.html" class="lang-en">Support &amp; FAQ</a>
+        <a href="terms.html" class="lang-tr">Kullanım Koşulları</a>
+        <a href="terms.html" class="lang-en">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrueURL — %100 Çevrimdışı Şüpheli Link & Phishing Analizi</title>
+  <meta
+    name="description"
+    content="TrueURL, hiçbir ağ isteği göndermeden %100 cihaz içinde şüpheli linkleri ve SMS/WhatsApp mesajlarını analiz eden mobil güvenlik uygulamasıdır."
+  />
+  <meta property="og:title" content="TrueURL — 100% Offline Suspicious Link & Phishing Analyzer" />
+  <meta
+    property="og:description"
+    content="Inspect SMS & WhatsApp links completely offline on-device. Homograph/Punycode, @-trap, Base64 redirects, brand spoofing, and real-time Link Guard."
+  />
+  <meta property="og:image" content="assets/icon.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="TrueURL Logo" />
+        <span>TrueURL</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#features" class="lang-tr">Özellikler</a>
+        <a href="#features" class="lang-en">Features</a>
+        <a href="#screens" class="lang-tr">Ekranlar</a>
+        <a href="#screens" class="lang-en">Screens</a>
+        <a href="privacy.html" class="lang-tr">Gizlilik</a>
+        <a href="privacy.html" class="lang-en">Privacy</a>
+        <a href="support.html" class="lang-tr">Destek</a>
+        <a href="support.html" class="lang-en">Support</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-set-lang="tr">TR</button>
+        <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">
+            <span class="pill-dot"></span>
+            <span class="lang-tr">%100 Çevrimdışı • Cihaz İçi Analiz • Sıfır Sunucu</span>
+            <span class="lang-en">100% Offline • On-Device Analysis • Zero Servers</span>
+          </div>
+
+          <h1 class="lang-tr">
+            Tıklamadan Önce <span class="gradient-text">Gerçek Linki</span> Gör.
+          </h1>
+          <h1 class="lang-en">
+            See the <span class="gradient-text">Real Link</span> Before You Tap.
+          </h1>
+
+          <p class="hero-lead lang-tr">
+            TrueURL; şüpheli bağlantıları veya içinde link geçen SMS / WhatsApp mesajlarının tamamını
+            hiçbir sunucuya göndermeden, tamamen telefonunuzun içinde analiz eder ve 0–100 risk puanıyla
+            oltalama (phishing) tuzaklarını saniyesinde ortaya çıkarır.
+          </p>
+          <p class="hero-lead lang-en">
+            TrueURL inspects suspicious URLs and full SMS / WhatsApp messages completely inside your
+            device without making a single network request — revealing phishing traps with a clear
+            0–100 risk score in milliseconds.
+          </p>
+
+          <div class="cta-row">
+            <a href="#screens" class="btn btn-primary">
+              <span class="lang-tr">Uygulama Ekranlarını İncele</span>
+              <span class="lang-en">Explore App Screens</span>
+            </a>
+            <a href="privacy.html" class="btn btn-secondary">
+              <span class="lang-tr">Gizlilik Politikası</span>
+              <span class="lang-en">Privacy Policy</span>
+            </a>
+            <a href="support.html" class="btn btn-secondary">
+              <span class="lang-tr">Destek &amp; SSS</span>
+              <span class="lang-en">Support &amp; FAQ</span>
+            </a>
+          </div>
+
+          <div class="trust-metrics">
+            <div class="metric">
+              <strong>0 Byte</strong>
+              <span class="lang-tr">Sunucuya Gönderilen Veri</span>
+              <span class="lang-en">Data Sent to Servers</span>
+            </div>
+            <div class="metric">
+              <strong>7 Katman</strong>
+              <span class="lang-tr">Çevrimdışı Tehdit Motoru</span>
+              <span class="lang-en">Offline Threat Engine</span>
+            </div>
+            <div class="metric">
+              <strong>TR / EN</strong>
+              <span class="lang-tr">Otomatik Dil &amp; Koyu/Açık Tema</span>
+              <span class="lang-en">Auto Locale &amp; Dark/Light Theme</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-emblem-card">
+            <div class="hero-emblem-top">
+              <img src="assets/icon.png" alt="TrueURL Shield" />
+              <div>
+                <div style="font-weight: 800; font-size: 18px;">TrueURL</div>
+                <div style="font-size: 12.5px; color: var(--text-muted);" class="lang-tr">
+                  Çevrimdışı Link Analiz Motoru
+                </div>
+                <div style="font-size: 12.5px; color: var(--text-muted);" class="lang-en">
+                  Offline Link Analysis Engine
+                </div>
+              </div>
+            </div>
+
+            <div class="demo-score-box">
+              <div class="demo-score-row">
+                <div>
+                  <div style="font-size: 10.5px; text-transform: uppercase; color: var(--text-muted); font-weight: 700;">
+                    <span class="lang-tr">Risk Skoru</span>
+                    <span class="lang-en">Risk Score</span>
+                  </div>
+                  <div class="demo-score-num">92<span style="font-size: 15px; color: var(--text-muted);">/100</span></div>
+                </div>
+                <span class="badge-danger">
+                  <span class="lang-tr">Yüksek Risk</span>
+                  <span class="lang-en">High Risk</span>
+                </span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill-danger"></div>
+              </div>
+              <div class="mono-box">https://garanti.com.giris.dogrulama.xyz/onay</div>
+              <div class="verdict-mini">
+                <strong class="lang-tr">Yüksek Riskli Tehdit Tespit Edildi (4 bulgu)</strong>
+                <strong class="lang-en">High-Risk Threat Signals Detected (4 findings)</strong>
+                <span class="lang-tr" style="color: var(--text-secondary);">
+                  Marka Taklidi Şüphesi: Garanti BBVA • Alt alan adı içine gizlenmiş sahte domain
+                </span>
+                <span class="lang-en" style="color: var(--text-secondary);">
+                  Brand Impersonation: Garanti BBVA • Fake domain embedded in subdomain
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <span class="lang-tr">Gelişmiş Çevrimdışı Analiz Motoru</span>
+            <span class="lang-en">Advanced Offline Analysis Engine</span>
+          </div>
+          <h2 class="lang-tr">Oltalama Tuzaklarını Cihaz İçinde Yakalar</h2>
+          <h2 class="lang-en">Catches Phishing Tricks Purely On-Device</h2>
+          <p class="lang-tr">
+            TrueURL kara listelere bağımlı kalmadan bağlantının teknik yapısını anlık olarak çözer ve
+            en yeni dolandırıcılık girişimlerini bile sıfır internetle tespit eder.
+          </p>
+          <p class="lang-en">
+            Instead of relying on cloud blacklists, TrueURL dissects the technical structure of every
+            URL locally — catching brand-new zero-day phishing lures with zero internet access.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🔤</div>
+            <h3 class="lang-tr">Punycode &amp; Homograph (IDN) Tespiti</h3>
+            <h3 class="lang-en">Punycode &amp; Homograph Detection</h3>
+            <p class="lang-tr">
+              <code>xn--</code> alan adlarını Unicode'a çevirir; Latin harfleri arasına gizlenmiş Kiril veya
+              Yunan harflerini (sahte banka/marka karakterleri) kod noktasıyla birlikte gösterir.
+            </p>
+            <p class="lang-en">
+              Decodes <code>xn--</code> domains to Unicode and highlights deceptive Cyrillic or Greek
+              lookalike characters mixed with Latin letters down to their exact Unicode codepoints.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">@</div>
+            <h3 class="lang-tr">"@" İşareti Yanıltma Tuzağı</h3>
+            <h3 class="lang-en">"@" Sign Authority Trap</h3>
+            <p class="lang-tr">
+              <code>marka.com@sahtehost.xyz</code> yapısındaki yanıltıcı ön eki ayırır ve tarayıcının
+              sizi gerçekte hangi sunucuya götüreceğini açıkça gösterir.
+            </p>
+            <p class="lang-en">
+              Exposes <code>brand.com@evilhost.xyz</code> credential traps by separating the deceptive
+              prefix from the actual destination server your browser would open.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🔐</div>
+            <h3 class="lang-tr">Gizli Yönlendirme &amp; Base64 Çözücü</h3>
+            <h3 class="lang-en">Hidden Redirect &amp; Base64 Unwrapper</h3>
+            <p class="lang-tr">
+              <code>?redirect=</code>, <code>?url=</code>, <code>?next=</code> gibi parametrelerin içine
+              URL-encoded veya Base64 ile gizlenmiş hedef bağlantıları cihaz içinde çözer.
+            </p>
+            <p class="lang-en">
+              Recursively decodes URL-encoded and Base64/Base64URL redirect targets hidden inside
+              query parameters such as <code>?redirect=</code>, <code>?url=</code>, and <code>?next=</code>.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🏦</div>
+            <h3 class="lang-tr">Marka Taklidi &amp; Aşırı Alt Alan Adı</h3>
+            <h3 class="lang-en">Brand Impersonation &amp; Subdomains</h3>
+            <p class="lang-tr">
+              <code>garanti.com.giris.dogrulama.xyz</code> gibi alt alan adı katmanlarını, harf/rakam
+              benzerliklerini (typosquatting) ve bilinen resmi alan adlarını çevrimdışı karşılaştırır.
+            </p>
+            <p class="lang-en">
+              Flags nested subdomains, fake domains embedded inside subdomains, typosquatting, and
+              impersonation of major banking, government, cargo, and global tech brands.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🌐</div>
+            <h3 class="lang-tr">IP Adresi, Gizlenmiş IP &amp; Port Kontrolü</h3>
+            <h3 class="lang-en">Raw IP, Obfuscated IP &amp; Port Check</h3>
+            <p class="lang-tr">
+              Alan adı yerine doğrudan IPv4/IPv6, Hex/Octal/sayısal IP kullanımı ve standart dışı
+              riskli port bağlantılarını (<code>:4444</code>, <code>:8080</code> vb.) anında uyarır.
+            </p>
+            <p class="lang-en">
+              Alerts on direct IPv4/IPv6 hosts, hex/octal/integer obfuscated IP addresses, and
+              non-standard or attacker-associated port numbers.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3 class="lang-tr">Link Kalkanı, Paylaşım &amp; WHOIS/SSL</h3>
+            <h3 class="lang-en">Link Guard, Share &amp; WHOIS/SSL</h3>
+            <p class="lang-tr">
+              SMS/WhatsApp mesajından otomatik URL ayıklar, Android'de tıklama öncesi Link Kalkanı
+              sunar ve dilerseniz tek dokunuşla WHOIS, SSL (crt.sh) ve VirusTotal sorgusuna erişim verir.
+            </p>
+            <p class="lang-en">
+              Auto-extracts links from full SMS/WhatsApp texts, offers Android pre-click Link Guard,
+              and provides optional one-tap WHOIS, SSL (crt.sh), VirusTotal, and DNS lookups.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Android & iOS Mobile Showcase -->
+    <section id="screens" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <span class="lang-tr">Mobil Uygulama Arayüzü</span>
+            <span class="lang-en">Mobile App Interface</span>
+          </div>
+          <h2 class="lang-tr">Android &amp; iOS Görünümleri</h2>
+          <h2 class="lang-en">Android &amp; iOS Experience</h2>
+          <p class="lang-tr">
+            Koyu ve açık tema destekli, sade ve hızlı siber güvenlik arayüzü. Platformlar arası
+            görünümü aşağıdan inceleyebilirsiniz.
+          </p>
+          <p class="lang-en">
+            Clean, fast cybersecurity UI supporting both Dark and Light themes. Switch between
+            Android and iOS previews below.
+          </p>
+        </div>
+
+        <div class="platform-tabs">
+          <div class="platform-switch" role="tablist">
+            <button type="button" class="platform-btn active" data-platform-tab="android">Android (5)</button>
+            <button type="button" class="platform-btn" data-platform-tab="ios">iOS (4)</button>
+          </div>
+        </div>
+
+        <p class="platform-summary" data-platform-only="android">
+          <span class="lang-tr">Gerçek Android cihaz ekran görüntüleri (Açık &amp; Koyu tema). Tam boy Ultra HD incelemek için herhangi bir ekrana tıklayın.</span>
+          <span class="lang-en">Real Android device screenshots (Dark &amp; Light theme). Click any screen to inspect in full Ultra HD.</span>
+        </p>
+        <p class="platform-summary" data-platform-only="ios" style="display:none;">
+          <span class="lang-tr">Gerçek iOS cihaz ekran görüntüleri. Tam boy Ultra HD incelemek için herhangi bir ekrana tıklayın.</span>
+          <span class="lang-en">Real iOS device screenshots. Click any screen to inspect in full Ultra HD.</span>
+        </p>
+
+        <div id="screenshots-grid" class="phones-grid"></div>
+      </div>
+    </section>
+
+    <!-- Ultra HD Fullscreen Lightbox -->
+    <div id="lightbox-modal" class="lightbox" role="dialog" aria-modal="true">
+      <div class="lightbox-inner">
+        <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+        <div id="lightbox-caption" class="lightbox-caption"></div>
+        <div class="lightbox-controls">
+          <button type="button" id="lightbox-prev" class="lightbox-btn">
+            <span class="lang-tr">← Önceki</span>
+            <span class="lang-en">← Prev</span>
+          </button>
+          <button type="button" id="lightbox-close" class="lightbox-btn">
+            <span class="lang-tr">Kapat (ESC)</span>
+            <span class="lang-en">Close (ESC)</span>
+          </button>
+          <button type="button" id="lightbox-next" class="lightbox-btn">
+            <span class="lang-tr">Sonraki →</span>
+            <span class="lang-en">Next →</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Privacy Manifesto -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="privacy-banner">
+          <div>
+            <div class="section-kicker" style="text-align:left;">
+              <span class="lang-tr">Önce Gizlilik Mimarisi</span>
+              <span class="lang-en">Privacy-First Architecture</span>
+            </div>
+            <h2 style="font-size:clamp(24px,3vw,32px); margin-bottom:12px;" class="lang-tr">
+              Verileriniz Cihazınızdan Asla Dışarı Çıkmaz
+            </h2>
+            <h2 style="font-size:clamp(24px,3vw,32px); margin-bottom:12px;" class="lang-en">
+              Your Data Never Leaves Your Device
+            </h2>
+            <p style="color:var(--text-secondary); margin-bottom:18px;" class="lang-tr">
+              TrueURL herhangi bir bulut sunucusu, veritabanı, üyelik sistemi veya reklam takip SDK'sı
+              içermez. Analiz ettiğiniz özel SMS mesajları ve bağlantılar yalnızca telefonunuzda kalır.
+            </p>
+            <p style="color:var(--text-secondary); margin-bottom:18px;" class="lang-en">
+              TrueURL uses no cloud backend, no database, no account login, and no analytics trackers.
+              Every SMS message and link you inspect stays strictly on your phone.
+            </p>
+            <a href="privacy.html" class="btn btn-secondary">
+              <span class="lang-tr">Gizlilik Politikasının Tamamını Oku</span>
+              <span class="lang-en">Read Full Privacy Policy</span>
+            </a>
+          </div>
+
+          <ul class="privacy-checklist">
+            <li>
+              <span class="check-icon">✓</span>
+              <span class="lang-tr">Sıfır arka plan ağ isteği (fetch / axios yok)</span>
+              <span class="lang-en">Zero background network calls (no fetch / axios)</span>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <span class="lang-tr">Hesap, kayıt, analitik veya takip çerezi yok</span>
+              <span class="lang-en">No accounts, analytics, or tracking SDKs</span>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <span class="lang-tr">Tarama geçmişi yalnızca cihazda saklanır &amp; tek tıkla silinir</span>
+              <span class="lang-en">History stored locally only &amp; wiped in one tap</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        © 2026 TrueURL • <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" class="lang-tr">Ana Sayfa</a>
+        <a href="index.html" class="lang-en">Home</a>
+        <a href="privacy.html" class="lang-tr">Gizlilik Politikası</a>
+        <a href="privacy.html" class="lang-en">Privacy Policy</a>
+        <a href="support.html" class="lang-tr">Destek &amp; SSS</a>
+        <a href="support.html" class="lang-en">Support &amp; FAQ</a>
+        <a href="terms.html" class="lang-tr">Kullanım Koşulları</a>
+        <a href="terms.html" class="lang-en">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
