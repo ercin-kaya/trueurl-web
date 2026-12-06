@@ -1,6 +1,6 @@
 (function () {
   var STORAGE_KEY = 'trueurl_site_lang';
-  var SUPPORTED = ['tr', 'en', 'de', 'es'];
+  var SUPPORTED = ['tr', 'en', 'de', 'es', 'ar'];
   var currentLang = 'tr';
   var currentPlatform = 'android';
   var lightboxIndex = 0;
@@ -26,8 +26,8 @@
       'hero.m1': 'Sunucuya Gönderilen Veri',
       'hero.m2Val': '8 Katman',
       'hero.m2': 'Çevrimdışı Tehdit Motoru',
-      'hero.m3Val': '4 Dil',
-      'hero.m3': 'TR • EN • DE • ES & Reklamsız',
+      'hero.m3Val': '5 Dil',
+      'hero.m3': 'TR • EN • DE • ES • AR & Reklamsız',
       'hero.cardSub': 'Çevrimdışı Link Analiz Motoru',
       'hero.scoreLbl': 'Risk Skoru',
       'hero.highRisk': 'Yüksek Risk',
@@ -101,8 +101,8 @@
       'hero.m1': 'Data Sent to Servers',
       'hero.m2Val': '8 Layers',
       'hero.m2': 'Offline Threat Engine',
-      'hero.m3Val': '4 Languages',
-      'hero.m3': 'TR • EN • DE • ES & Ad-Free',
+      'hero.m3Val': '5 Languages',
+      'hero.m3': 'TR • EN • DE • ES • AR & Ad-Free',
       'hero.cardSub': 'Offline Link Analysis Engine',
       'hero.scoreLbl': 'Risk Score',
       'hero.highRisk': 'High Risk',
@@ -176,8 +176,8 @@
       'hero.m1': 'An Server gesendete Daten',
       'hero.m2Val': '8 Schichten',
       'hero.m2': 'Offline-Prüfmotor',
-      'hero.m3Val': '4 Sprachen',
-      'hero.m3': 'TR • EN • DE • ES & Werbefrei',
+      'hero.m3Val': '5 Sprachen',
+      'hero.m3': 'TR • EN • DE • ES • AR & Werbefrei',
       'hero.cardSub': 'Offline-Link-Analyse-Engine',
       'hero.scoreLbl': 'Risikowert',
       'hero.highRisk': 'Hohes Risiko',
@@ -251,8 +251,8 @@
       'hero.m1': 'Datos enviados a servidores',
       'hero.m2Val': '8 Capas',
       'hero.m2': 'Motor offline de amenazas',
-      'hero.m3Val': '4 Idiomas',
-      'hero.m3': 'TR • EN • DE • ES y sin anuncios',
+      'hero.m3Val': '5 Idiomas',
+      'hero.m3': 'TR • EN • DE • ES • AR y sin anuncios',
       'hero.cardSub': 'Motor offline de análisis URL',
       'hero.scoreLbl': 'Nivel de riesgo',
       'hero.highRisk': 'Alto riesgo',
@@ -306,32 +306,123 @@
       'foot.support': 'Soporte y FAQ',
       'foot.terms': 'Términos de uso',
     },
+    ar: {
+      'nav.home': 'الرئيسية',
+      'nav.features': 'المميزات',
+      'nav.screens': 'الشاشات',
+      'nav.download': 'تحميل',
+      'nav.privacy': 'الخصوصية',
+      'nav.support': 'الدعم',
+      'nav.terms': 'الشروط',
+      'hero.pill': '100% بدون إنترنت • تحليل داخل الجهاز • صفر خوادم',
+      'hero.titleBefore': 'قبل أن تنقر، ',
+      'hero.titleHighlight': 'اكشف الرابط الحقيقي',
+      'hero.titleAfter': '.',
+      'hero.lead':
+        'يفحص TrueURL الروابط المشبوهة أو رسائل SMS وواتساب الكاملة داخل هاتفك بنسبة 100% بدون إنترنت أو خوادم، ويكشف فخاخ التصيد والاحتيال بدرجة خطورة واضحة من 0 إلى 100 خلال لحظات.',
+      'hero.ctaDownload': 'حمّل التطبيق',
+      'hero.ctaScreens': 'استعرض الشاشات',
+      'hero.ctaPrivacy': 'سياسة الخصوصية',
+      'hero.m1': 'بيانات تُرسل للخوادم',
+      'hero.m2Val': '8 طبقات',
+      'hero.m2': 'محرك كشف محلي',
+      'hero.m3Val': '5 لغات',
+      'hero.m3': 'AR • TR • EN • DE • ES بلا إعلانات',
+      'hero.cardSub': 'محرك تحليل الروابط بدون إنترنت',
+      'hero.scoreLbl': 'مستوى الخطورة',
+      'hero.highRisk': 'خطورة عالية',
+      'hero.verdictTitle': 'تم رصد مؤشرات خطورة عالية (5 نتائج)',
+      'hero.verdictBody': 'اشتباه انتحال علامة تجارية • نطاق مزيف مخفي داخل نطاق فرعي',
+      'feat.kicker': 'محرك تحليل متقدم بدون إنترنت',
+      'feat.title': 'يكشف حيل التصيد داخل جهازك فوراً',
+      'feat.sub':
+        'بدلاً من الاعتماد على قوائم سحابية، يحلّل TrueURL البنية التقنية لكل رابط محلياً ليكشف أحدث محاولات الاحتيال حتى بدون اتصال بالإنترنت.',
+      'feat.f1t': 'كشف Punycode والأحرف المتشابهة (IDN)',
+      'feat.f1b':
+        'يفك ترميز نطاقات xn-- ويكشف الأحرف السيريلية أو اليونانية المخادعة الممزوجة مع الحروف اللاتينية.',
+      'feat.f2t': 'فخ التضليل برمز "@"',
+      'feat.f2b':
+        'يكشف حيل brand.com@evil.xyz ويفصل البادئة المضللة عن الخادم الحقيقي الذي سيفتحه المتصفح.',
+      'feat.f3t': 'التحويلات المخفية وفك تشفير Base64',
+      'feat.f3b':
+        'يكشف الوجهات المخفية داخل معاملات ?redirect= و ?url= ويفك تشفير Base64 محلياً بدون إنترنت.',
+      'feat.f4t': 'انتحال العلامات وتكديس النطاقات الفرعية',
+      'feat.f4b':
+        'يكشف التقليد الإملائي والنطاقات المزيفة المخبأة داخل نطاقات فرعية طويلة ويطابقها مع النطاقات الرسمية.',
+      'feat.f5t': 'الاستضافة المجانية وعناوين IP والإنتروبيا',
+      'feat.f5b':
+        'يرصد استغلال web.app و pages.dev و duckdns.org وعناوين IP المباشرة والمنافذ الخطرة وإنتروبيا النطاق.',
+      'feat.f6t': 'درع الروابط والمشاركة و WHOIS / SSL',
+      'feat.f6b':
+        'يستخرج الروابط من الرسائل تلقائياً، ويوفر درع الروابط قبل الفتح مع اختصارات اختيارية لـ WHOIS و SSL و VirusTotal.',
+      'scr.kicker': 'واجهة التطبيق',
+      'scr.title': 'تجربة Android و iOS',
+      'scr.sub':
+        'تصميم فاخر بوضع ليلي ونهاري. اضغط على أي شاشة لعرضها بدقة Ultra HD كاملة.',
+      'scr.zoom': 'تكبير HD',
+      'lb.prev': 'السابق →',
+      'lb.close': 'إغلاق (ESC)',
+      'lb.next': '← التالي',
+      'dl.kicker': 'جاهز لأجهزة Android و iOS',
+      'dl.title': 'حمّل TrueURL',
+      'dl.sub':
+        'الحماية الأساسية مجانية 100% وخالية من الإعلانات دائماً. ستتفعّل روابط المتاجر الرسمية هنا فور اعتماد النشر.',
+      'dl.status': 'قيد المراجعة • قريباً',
+      'dl.notePrefix': 'للدعم أو طلبات التجربة المبكرة:',
+      'priv.kicker': 'معمارية الخصوصية أولاً',
+      'priv.title': 'بياناتك لا تغادر هاتفك أبداً',
+      'priv.body':
+        'لا يحتوي TrueURL على أي خوادم سحابية أو قواعد بيانات أو حسابات أو أدوات تتبع وإعلانات. جميع رسائلك وروابطك تبقى حصرياً داخل هاتفك.',
+      'priv.cta': 'اقرأ سياسة الخصوصية الكاملة',
+      'priv.p1': 'صفر طلبات شبكة في الخلفية (بدون fetch / axios)',
+      'priv.p2': 'بدون حسابات أو إعلانات أو أدوات تتبع',
+      'priv.p3': 'سجل محلي فقط ويُمسح بلمسة واحدة',
+      'foot.privacy': 'سياسة الخصوصية',
+      'foot.support': 'الدعم والأسئلة الشائعة',
+      'foot.terms': 'شروط الاستخدام',
+    },
   };
 
   var GALLERY_CAPTIONS = {
     tr: [
-      { slug: '1-scanner', title: '1. Tarayıcı & 0–100 Risk Skoru', desc: 'SMS/WhatsApp metninden linki otomatik ayıklar ve sonucu kutu içinde özetler.' },
-      { slug: '2-findings', title: '2. 8 Katmanlı Tehdit Bulguları', desc: 'Marka taklidi, Homograph sahte harfleri, Base64 yönlendirme ve ücretsiz hosting.' },
-      { slug: '3-breakdown', title: '3. Yapısal Çözümleme & WHOIS/SSL', desc: 'Protokol, URL entropisi, uzantı kategorisi ve tek dokunuşlu WHOIS, SSL & VirusTotal.' },
-      { slug: '4-guard', title: '4. Link Kalkanı & %100 Gizlilik', desc: 'Siteye bağlanılmadan önce risk uyarısı — sıfır reklam, sıfır sunucu.' },
+      { slug: '1-hero', title: '1. Tıklamadan Önce Gerçek Linki Gör', desc: '8 katmanlı çevrimdışı analiz motoru, 0–100 risk puanı ve SMS/WhatsApp link ayıklama.' },
+      { slug: '2-safe', title: '2. Güvenli Olanı Anında Bil (0/100)', desc: 'Resmi banka ve marka alan adlarını internetsiz doğrular, temiz bağlantıları onaylar.' },
+      { slug: '3-caution', title: '3. Şüpheli Tuzakları Fark Et (56/100)', desc: 'bit.ly kısaltıcıları, ücretsiz hosting (web.app) istismarını ve gizli yönlendirmeleri uyarır.' },
+      { slug: '4-danger', title: '4. Oltalama Linklerini Engelle (100/100)', desc: 'Marka taklidi, Punycode sahte harfleri ve Base64 gizli phishing hedeflerini durdurur.' },
+      { slug: '5-intel', title: '5. Derin URL Analizi & WHOIS / SSL', desc: 'Yapısal alan adı çözümleme, URL entropisi ve tek dokunuşlu WHOIS, SSL & VirusTotal.' },
+      { slug: '6-privacy', title: '6. Verilerin Sadece Telefonunda Kalır', desc: 'Sıfır sunucu, sıfır reklam, 5 dil (TR/EN/DE/ES/AR) ve göz yormayan Açık/Koyu tema.' },
     ],
     en: [
-      { slug: '1-scanner', title: '1. Scanner & 0–100 Risk Score', desc: 'Auto-extracts links from full messages and summarizes the primary verdict immediately.' },
-      { slug: '2-findings', title: '2. 8-Layer Threat Findings', desc: 'Brand impersonation, Punycode homographs, Base64 hidden redirects, and free hosting.' },
-      { slug: '3-breakdown', title: '3. Domain Intel & WHOIS / SSL', desc: 'Protocol, URL entropy, TLD type, and optional one-tap WHOIS, SSL & VirusTotal.' },
-      { slug: '4-guard', title: '4. Link Guard & 100% Privacy', desc: 'Pre-connection protection screen — zero ads, zero servers, zero tracking.' },
+      { slug: '1-hero', title: '1. See the Real Link Before You Tap', desc: '8-layer offline threat engine, 0–100 risk score, and automatic SMS/WhatsApp link extraction.' },
+      { slug: '2-safe', title: '2. Know What\'s Safe Instantly (0/100)', desc: 'Verifies known official bank & brand domains purely offline in milliseconds.' },
+      { slug: '3-caution', title: '3. Spot Suspicious Links Early (56/100)', desc: 'Flags URL shorteners (bit.ly), free hosting abuse (web.app), and masked query redirects.' },
+      { slug: '4-danger', title: '4. Block Phishing Traps (100/100)', desc: 'Catches brand impersonation, Punycode homographs, and Base64 encoded phishing destinations.' },
+      { slug: '5-intel', title: '5. Deep URL Breakdown & WHOIS / SSL', desc: 'Full structural dissection, Shannon URL entropy, plus one-tap WHOIS, SSL & VirusTotal.' },
+      { slug: '6-privacy', title: '6. Your Data Stays Only on Your Phone', desc: 'Zero servers, zero ads, 5 native languages (TR/EN/DE/ES/AR), and Dark & Light themes.' },
     ],
     de: [
-      { slug: '1-scanner', title: '1. Scanner & 0–100 Risikowert', desc: 'Extrahiert Links aus Nachrichten und zeigt das Ergebnis direkt im Risikofeld.' },
-      { slug: '2-findings', title: '2. 8-Schicht-Befunde', desc: 'Markenimitation, Homograph-Zeichen, Base64-Weiterleitungen und Free-Hosting.' },
-      { slug: '3-breakdown', title: '3. Domain-Infos & WHOIS / SSL', desc: 'Protokoll, URL-Entropie, Endung und optionale WHOIS-, SSL- & VirusTotal-Abfragen.' },
-      { slug: '4-guard', title: '4. Link-Wächter & 100% Datenschutz', desc: 'Schnellprüfung vor dem Verbindungsaufbau — werbefrei und ohne Server.' },
+      { slug: '1-hero', title: '1. Sieh den echten Link vor dem Klick', desc: '8-stufige Offline-Analyse, 0–100 Risiko-Score und automatischer SMS-/WhatsApp-Extraktor.' },
+      { slug: '2-safe', title: '2. Sofort wissen, was sicher ist (0/100)', desc: 'Prüft offizielle Bank- & Markendomains komplett lokal in Millisekunden.' },
+      { slug: '3-caution', title: '3. Verdächtige Links erkennen (56/100)', desc: 'Warnt vor Kurzlinks (bit.ly), Gratis-Hosting-Missbrauch (web.app) und Umleitungen.' },
+      { slug: '4-danger', title: '4. Phishing-Fallen blockieren (100/100)', desc: 'Entlarvt Markenimitation, Punycode-Zeichen und Base64-kodierte Phishing-Ziele.' },
+      { slug: '5-intel', title: '5. Tiefe URL-Analyse & WHOIS / SSL', desc: 'Struktur-Zerlegung, URL-Entropie sowie optionale WHOIS-, SSL- & VirusTotal-Abfragen.' },
+      { slug: '6-privacy', title: '6. Deine Daten bleiben auf deinem Handy', desc: 'Keine Server, werbefrei, 5 Sprachen (TR/EN/DE/ES/AR) im Dunkel- und Hellmodus.' },
     ],
     es: [
-      { slug: '1-scanner', title: '1. Escáner y puntaje 0–100', desc: 'Extrae enlaces de mensajes completos y muestra el veredicto al instante.' },
-      { slug: '2-findings', title: '2. Hallazgos de 8 capas', desc: 'Suplantación de marca, caracteres Homograph, Base64 oculto y hosting gratuito.' },
-      { slug: '3-breakdown', title: '3. Desglose URL y WHOIS / SSL', desc: 'Protocolo, entropía URL, extensión y accesos opcionales a WHOIS, SSL y VirusTotal.' },
-      { slug: '4-guard', title: '4. Escudo y 100% Privacidad', desc: 'Comprobación previa antes de conectar — sin anuncios ni servidores.' },
+      { slug: '1-hero', title: '1. Mira el enlace real antes de tocar', desc: 'Motor offline de 8 capas, riesgo 0–100 y extracción automática en mensajes SMS/WhatsApp.' },
+      { slug: '2-safe', title: '2. Sabe al instante qué es seguro (0/100)', desc: 'Verifica dominios oficiales de bancos y marcas sin conexión en milisegundos.' },
+      { slug: '3-caution', title: '3. Detecta enlaces sospechosos (56/100)', desc: 'Alerta sobre acortadores (bit.ly), hosting gratuito (web.app) y redirecciones ocultas.' },
+      { slug: '4-danger', title: '4. Bloquea trampas phishing (100/100)', desc: 'Expone suplantación de marcas, homógrafos Punycode y destinos Base64 ocultos.' },
+      { slug: '5-intel', title: '5. Análisis profundo y WHOIS / SSL', desc: 'Desglose estructural, entropía URL y accesos directos a WHOIS, SSL y VirusTotal.' },
+      { slug: '6-privacy', title: '6. Tus datos solo en tu teléfono', desc: 'Cero servidores, sin anuncios, 5 idiomas (TR/EN/DE/ES/AR) y tema Oscuro y Claro.' },
+    ],
+    ar: [
+      { slug: '1-hero', title: '1. قبل أن تنقر، اكشف الرابط الحقيقي', desc: 'محرك محلي من 8 طبقات، تقييم خطورة 0–100، واستخراج تلقائي من رسائل SMS وواتساب.' },
+      { slug: '2-safe', title: '2. تحقق من المواقع الآمنة فوراً (0/100)', desc: 'يطابق النطاقات الرسمية للبنوك والشركات الكبرى محلياً خلال أجزاء من الثانية.' },
+      { slug: '3-caution', title: '3. اكتشف الروابط المشبوهة مبكراً (56/100)', desc: 'ينبهك فوراً من روابط bit.ly المختصرة واستغلال الاستضافة المجانية web.app والتحويلات المخفية.' },
+      { slug: '4-danger', title: '4. أوقف روابط التصيد والاحتيال (100/100)', desc: 'يكشف انتحال البنوك وأحرف Punycode المخادعة ووجهات Base64 المشفرة قبل الفتح.' },
+      { slug: '5-intel', title: '5. تحليل بنيوي عميق و WHOIS / SSL', desc: 'تفكيك كامل للرابط وإنتروبيا النطاق مع وصول اختياري بلمسة واحدة إلى WHOIS و SSL و VirusTotal.' },
+      { slug: '6-privacy', title: '6. بياناتك داخل هاتفك فقط • داكن وفاتح', desc: 'صفر خوادم، بلا إعلانات، دعم كامل لـ 5 لغات (AR/TR/EN/DE/ES) ومظهر داكن وفاتح.' },
     ],
   };
 
@@ -459,6 +550,7 @@
     currentLang = lang;
     document.documentElement.setAttribute('data-lang', lang);
     document.documentElement.setAttribute('lang', lang);
+    document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
 
     document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
       btn.classList.toggle('active', btn.getAttribute('data-set-lang') === lang);

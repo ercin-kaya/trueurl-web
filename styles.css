@@ -143,29 +143,50 @@ a:hover {
   color: #0b1120;
 }
 
-/* Language Visibility Toggle (TR / EN / DE / ES) */
+/* Language Visibility Toggle (TR / EN / DE / ES / AR) */
 html[data-lang="tr"] .lang-en,
 html[data-lang="tr"] .lang-de,
-html[data-lang="tr"] .lang-es {
+html[data-lang="tr"] .lang-es,
+html[data-lang="tr"] .lang-ar {
   display: none !important;
 }
 
 html[data-lang="en"] .lang-tr,
 html[data-lang="en"] .lang-de,
-html[data-lang="en"] .lang-es {
+html[data-lang="en"] .lang-es,
+html[data-lang="en"] .lang-ar {
   display: none !important;
 }
 
 html[data-lang="de"] .lang-tr,
 html[data-lang="de"] .lang-en,
-html[data-lang="de"] .lang-es {
+html[data-lang="de"] .lang-es,
+html[data-lang="de"] .lang-ar {
   display: none !important;
 }
 
 html[data-lang="es"] .lang-tr,
 html[data-lang="es"] .lang-en,
-html[data-lang="es"] .lang-de {
+html[data-lang="es"] .lang-de,
+html[data-lang="es"] .lang-ar {
   display: none !important;
+}
+
+html[data-lang="ar"] .lang-tr,
+html[data-lang="ar"] .lang-en,
+html[data-lang="ar"] .lang-de,
+html[data-lang="ar"] .lang-es {
+  display: none !important;
+}
+
+/* RTL Refinements (Keep URLs & language codes LTR) */
+html[dir="rtl"] .mono-box,
+html[dir="rtl"] .lang-switch {
+  direction: ltr;
+}
+
+html[dir="rtl"] .mono-box {
+  text-align: left;
 }
 
 /* Hero Section */
@@ -534,8 +555,8 @@ html[data-lang="es"] .lang-de {
 
 .phones-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
   align-items: start;
 }
 
@@ -543,12 +564,12 @@ html[data-lang="es"] .lang-de {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
 }
 
 .phone-frame {
   width: 100%;
-  max-width: 270px;
+  max-width: 340px;
   background: #060d0e;
   border: 1.5px solid var(--border-strong);
   border-radius: 26px;
