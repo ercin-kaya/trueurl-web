@@ -569,7 +569,7 @@ html[dir="rtl"] .mono-box {
 
 .phone-frame {
   width: 100%;
-  max-width: 340px;
+  max-width: 360px;
   background: #060d0e;
   border: 1.5px solid var(--border-strong);
   border-radius: 26px;
@@ -664,8 +664,8 @@ html[dir="rtl"] .mono-box {
 }
 
 .lightbox-img {
-  max-height: 80vh;
-  max-width: 88vw;
+  max-height: 86vh;
+  max-width: 92vw;
   width: auto;
   height: auto;
   border-radius: 24px;
