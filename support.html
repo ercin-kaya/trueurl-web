@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TrueURL — Destek &amp; SSS / Support &amp; FAQ</title>
-  <meta name="description" content="TrueURL Destek, kurulum rehberi ve sıkça sorulan sorular." />
+  <meta name="description" content="TrueURL Support, setup guide, and frequently asked questions (TR, EN, DE, ES)." />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="stylesheet" href="styles.css" />
   <script src="site.js" defer></script>
@@ -18,19 +18,17 @@
       </a>
 
       <nav class="nav-links">
-        <a href="index.html" class="lang-tr">Ana Sayfa</a>
-        <a href="index.html" class="lang-en">Home</a>
-        <a href="privacy.html" class="lang-tr">Gizlilik</a>
-        <a href="privacy.html" class="lang-en">Privacy</a>
-        <a href="support.html" class="active lang-tr">Destek</a>
-        <a href="support.html" class="active lang-en">Support</a>
-        <a href="terms.html" class="lang-tr">Koşullar</a>
-        <a href="terms.html" class="lang-en">Terms</a>
+        <a href="index.html" data-i18n="nav.home">Ana Sayfa</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Gizlilik</a>
+        <a href="support.html" class="active" data-i18n="nav.support">Destek</a>
+        <a href="terms.html" data-i18n="nav.terms">Koşullar</a>
       </nav>
 
       <div class="lang-switch" role="group" aria-label="Language">
         <button type="button" class="lang-btn active" data-set-lang="tr">TR</button>
         <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-set-lang="de">DE</button>
+        <button type="button" class="lang-btn" data-set-lang="es">ES</button>
       </div>
     </div>
   </header>
@@ -56,9 +54,9 @@
           <div class="faq-item">
             <h3>TrueURL gerçekten internet olmadan mı çalışıyor?</h3>
             <p>
-              Evet. Tüm URL çözümleme, Punycode/Homograph, <code>@</code> tuzağı, IP/port, marka taklidi
-              ve Base64 çözme işlemleri telefonunuzda %100 çevrimdışı çalışır. Uçak modunda dahi aynı hızda
-              analiz yapabilirsiniz.
+              Evet. Tüm URL çözümleme, Punycode/Homograph, <code>@</code> tuzağı, IP/port, marka taklidi,
+              ücretsiz hosting istismarı ve Base64 çözme işlemleri telefonunuzda %100 çevrimdışı çalışır.
+              Uçak modunda dahi aynı hızda analiz yapabilirsiniz.
             </p>
           </div>
 
@@ -90,10 +88,12 @@
           </div>
 
           <div class="faq-item">
-            <h3>Tarama geçmişimi nasıl silebilirim?</h3>
+            <h3>Tarama geçmişimi nasıl silebilirim veya kapatabilirim?</h3>
             <p>
               Alt menüdeki <strong>Geçmiş</strong> sekmesine girip sağ üstteki <strong>"Geçmişi Temizle"</strong>
-              butonuna basarak cihazınızda kayıtlı tüm taramaları tek dokunuşla kalıcı olarak silebilirsiniz.
+              butonuna basarak kayıtlı tüm taramaları tek dokunuşla silebilirsiniz. Dilerseniz
+              <strong>Ayarlar</strong> ekranından <em>"Tarama Geçmişini Kaydet"</em> seçeneğini kapatarak
+              tam gizli (incognito) modda kullanabilirsiniz.
             </p>
           </div>
         </div>
@@ -118,8 +118,8 @@
             <h3>Does TrueURL really work without an internet connection?</h3>
             <p>
               Yes. All URL parsing, Punycode/Homograph checks, <code>@</code>-trap detection, IP/port
-              inspection, brand impersonation checks, and Base64 redirect decoding run 100% locally on
-              your device — even in Airplane Mode.
+              inspection, brand impersonation checks, free-hosting abuse checks, and Base64 redirect decoding
+              run 100% locally on your device — even in Airplane Mode.
             </p>
           </div>
 
@@ -151,10 +151,137 @@
           </div>
 
           <div class="faq-item">
-            <h3>How do I delete my scan history?</h3>
+            <h3>How do I delete or disable my scan history?</h3>
             <p>
               Open the <strong>History</strong> tab and tap <strong>"Clear History"</strong> to permanently
-              erase all locally saved scan records from your device in one tap.
+              erase all locally saved scan records in one tap. You can also turn off
+              <em>"Save Scan History"</em> in <strong>Settings</strong> for private incognito scanning.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- GERMAN SUPPORT -->
+      <article class="doc-card lang-de">
+        <h1>Support &amp; Häufig gestellte Fragen</h1>
+        <div class="doc-meta">
+          App: <strong>TrueURL</strong> • Technischer Support &amp; Feedback:
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>
+        </div>
+
+        <div class="callout-safe">
+          <strong>Direkter Kontakt:</strong> Für Fehlerberichte, Funktionswünsche oder Fragen zu TrueURL
+          schreiben Sie uns bitte direkt an
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>.
+        </div>
+
+        <h2>Häufig gestellte Fragen (FAQ)</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Funktioniert TrueURL wirklich komplett ohne Internet?</h3>
+            <p>
+              Ja. Die gesamte URL-Analyse — einschließlich Punycode-/Homograph-Prüfung, <code>@</code>-Falle,
+              IP-/Port-Kontrolle, Markenimitation, Missbrauch kostenloser Hosting-Dienste und Base64-Dekodierung —
+              läuft zu 100 % lokal auf Ihrem Gerät, sogar im Flugmodus.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Wie aktiviere ich den Link-Schutz vor dem Öffnen unter Android?</h3>
+            <p>
+              Öffnen Sie <strong>Einstellungen → Apps → Standard-Apps → Browser-App</strong> und wählen Sie
+              <strong>TrueURL</strong>. Alternativ können Sie jede SMS- oder WhatsApp-Nachricht über
+              <strong>Teilen → TrueURL</strong> direkt prüfen lassen.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Wie prüfe ich Links unter iOS besonders schnell?</h3>
+            <p>
+              Kopieren Sie einen Link oder eine Nachricht und öffnen Sie TrueURL — oben erscheint sofort das
+              Ein-Tipp-Banner für die Zwischenablage. Zusätzlich können Sie in Apple Kurzbefehle (Shortcuts)
+              den Deep-Link <code>trueurl://guard?url=</code> verwenden.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Was machen die Schaltflächen WHOIS, SSL und VirusTotal?</h3>
+            <p>
+              TrueURL stellt von sich aus niemals eine Internetverbindung her. Erst wenn Sie aktiv auf einen
+              dieser Chips tippen, öffnet Ihr Gerätebrowser direkt die jeweilige externe Prüfseite — ohne die
+              verdächtige Website selbst aufzurufen.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Wie kann ich meinen Scan-Verlauf löschen oder deaktivieren?</h3>
+            <p>
+              Tippen Sie im Tab <strong>Verlauf</strong> auf <strong>„Verlauf löschen“</strong>, um alle lokal
+              gespeicherten Einträge dauerhaft zu entfernen. In den <strong>Einstellungen</strong> können Sie
+              außerdem <em>„Scan-Verlauf speichern“</em> ausschalten.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SPANISH SUPPORT -->
+      <article class="doc-card lang-es">
+        <h1>Soporte y Preguntas Frecuentes</h1>
+        <div class="doc-meta">
+          Aplicación: <strong>TrueURL</strong> • Soporte técnico y comentarios:
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>
+        </div>
+
+        <div class="callout-safe">
+          <strong>Contacto directo:</strong> Para reportar errores, sugerir funciones o recibir ayuda con TrueURL,
+          escríbenos directamente a
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>.
+        </div>
+
+        <h2>Preguntas Frecuentes (FAQ)</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>¿TrueURL funciona de verdad sin conexión a internet?</h3>
+            <p>
+              Sí. Todo el análisis de URL —Punycode/homógrafos, trampa <code>@</code>, inspección de IP/puertos,
+              suplantación de marcas, abuso de hosting gratuito y decodificación Base64— se ejecuta 100 % en local
+              dentro de tu teléfono, incluso en Modo Avión.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>¿Cómo activo el Escudo de Enlaces antes de abrir en Android?</h3>
+            <p>
+              Abre <strong>Ajustes → Aplicaciones → Aplicaciones predeterminadas → Navegador</strong> y elige
+              <strong>TrueURL</strong>. También puedes enviar cualquier mensaje de SMS o WhatsApp directamente
+              mediante <strong>Compartir → TrueURL</strong>.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>¿Cómo analizo enlaces rápidamente en iOS?</h3>
+            <p>
+              Copia cualquier enlace o mensaje y cambia a TrueURL para ver el banner de análisis en un toque.
+              También puedes crear automatizaciones en Atajos de Apple (Shortcuts) usando el enlace profundo
+              <code>trueurl://guard?url=</code>.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>¿Qué hacen los botones de WHOIS, SSL y VirusTotal?</h3>
+            <p>
+              TrueURL nunca se conecta a internet automáticamente. Solo cuando pulsas uno de estos botones, el
+              navegador de tu dispositivo abre directamente la página de consulta del dominio sin visitar nunca
+              el sitio sospechoso.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>¿Cómo puedo borrar o desactivar mi historial de análisis?</h3>
+            <p>
+              Abre la pestaña <strong>Historial</strong> y pulsa <strong>«Borrar historial»</strong> para eliminar
+              de forma permanente todos los registros locales con un toque. También puedes desactivar
+              <em>«Guardar historial de análisis»</em> en <strong>Ajustes</strong> para usar el modo incógnito.
             </p>
           </div>
         </div>
@@ -168,14 +295,10 @@
         © 2026 TrueURL • <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>
       </div>
       <div class="footer-links">
-        <a href="index.html" class="lang-tr">Ana Sayfa</a>
-        <a href="index.html" class="lang-en">Home</a>
-        <a href="privacy.html" class="lang-tr">Gizlilik Politikası</a>
-        <a href="privacy.html" class="lang-en">Privacy Policy</a>
-        <a href="support.html" class="lang-tr">Destek &amp; SSS</a>
-        <a href="support.html" class="lang-en">Support &amp; FAQ</a>
-        <a href="terms.html" class="lang-tr">Kullanım Koşulları</a>
-        <a href="terms.html" class="lang-en">Terms of Use</a>
+        <a href="index.html" data-i18n="nav.home">Ana Sayfa</a>
+        <a href="privacy.html" data-i18n="foot.privacy">Gizlilik Politikası</a>
+        <a href="support.html" data-i18n="foot.support">Destek &amp; SSS</a>
+        <a href="terms.html" data-i18n="foot.terms">Kullanım Koşulları</a>
       </div>
     </div>
   </footer>

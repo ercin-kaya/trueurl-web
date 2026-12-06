@@ -1,29 +1,20 @@
-# TrueURL Ultra HD Ekran Görüntüleri (`docs/screenshots/`)
+# TrueURL Studio Ultra HD Ekran Görüntüleri (`docs/screenshots/`)
 
-Tüm 18 gerçek ekran görüntüsü **1440px Ultra HD** çözünürlüğe (`1440×3200` Android, `1440×3116` iOS) Lanczos yükseltme + UnsharpMask netleştirme ile kayıpsız PNG olarak işlenmiştir.
+Bu klasörde **TrueURL**'nin yeni **Obsidian Carbon & Emerald-Teal (`#070D0E` / `#14D8A6`)** temasına uyumlu, **2× süper örnekleme (`2580×5592` → LANCZOS `1290×2796` + UnsharpMask)** ile kayıpsız PNG olarak üretilmiş **32 adet stüdyo tanıtım görseli** yer alır.
 
-### Android — Türkçe (`TR`)
-- `android-tr-1-scanner.png` — Ana Tarayıcı & 100/100 Yüksek Risk
-- `android-tr-2-findings.png` — Tespit Edilen Bulgular (5 bulgu)
-- `android-tr-3-breakdown.png` — URL Yapısal Çözümleme & WHOIS / SSL / VirusTotal
-- `android-tr-4-history.png` — Tarama Geçmişi
-- `android-tr-5-settings.png` — Ayarlar, Gizlilik & Android Link Kalkanı
+- **Çözünürlük:** `1290×2796` px (Apple App Store 6.7" iPhone & Google Play Store uyumlu Ultra HD dikey format)
+- **Platformlar:** `android` ve `ios` (cihaz çerçevesi ve üst çubuk platforma özeldir; geliştirici arayüzü/sistem karmaşası içermez)
+- **Diller:** `tr` (Türkçe), `en` (English), `de` (Deutsch), `es` (Español)
 
-### Android — English (`EN` • Dark Theme)
-- `android-en-1-scanner.png` — Scanner & 100/100 High Risk
-- `android-en-2-findings.png` — Detected Findings (5 findings)
-- `android-en-3-guard.png` — Real-Time Protection & Link Guard Setup
-- `android-en-4-history.png` — Scan History
-- `android-en-5-settings.png` — Privacy Guarantee & Browser Handoff
+## Dosya Adlandırma Şeması
 
-### iOS — Türkçe (`TR`)
-- `ios-tr-1-scanner.png` — Ana Tarayıcı & Otomatik Pano Algılama
-- `ios-tr-2-guard.png` — TrueURL Link Kalkanı (100/100 Yüksek Risk)
-- `ios-tr-3-history.png` — Tarama Geçmişi
-- `ios-tr-4-settings.png` — Ayarlar, Gizlilik & iOS Kestirmeler
+`{android|ios}-{tr|en|de|es}-{ekran}.png`
 
-### iOS — English (`EN`)
-- `ios-en-1-scanner.png` — Scanner & Auto Clipboard Banner
-- `ios-en-2-breakdown.png` — Findings & URL Structural Breakdown
-- `ios-en-3-history.png` — Scan History
-- `ios-en-4-settings.png` — Privacy & iOS Shortcuts Guide
+Her platform × dil kombinasyonu için 4 ekran bulunur (`2 × 4 × 4 = 32` PNG):
+
+1. `1-scanner.png` — Ana Tarayıcı & 100/100 Yüksek Risk Skoru
+2. `2-findings.png` — 8 Katmanlı Çevrimdışı Tehdit Bulguları
+3. `3-breakdown.png` — URL Yapısal Çözümleme, Entropi & WHOIS / SSL / VirusTotal
+4. `4-guard.png` — Tıklama Öncesi Link Kalkanı & %100 Gizlilik
+
+> **Not:** İleride gerçek cihazdan aldığınız yeni ekran görüntülerini web sitesinde kullanmak isterseniz, yalnızca aynı dosya adlarıyla bu klasördeki dosyaların üzerine yazmanız yeterlidir; site otomatik olarak yeni görselleri gösterir.
