@@ -1,21 +1,22 @@
 :root {
-  --bg: #070d0e;
-  --surface: #0e1719;
-  --surface-elevated: #142225;
-  --input-bg: #091113;
-  --border: #1b2e32;
-  --border-strong: #284348;
-  --text: #f4faf9;
-  --text-secondary: #c2d6d4;
-  --text-muted: #6f8e8c;
-  --accent: #14d8a6;
-  --accent-soft: rgba(20, 216, 166, 0.14);
+  --bg: #09090b;
+  --surface: #121215;
+  --surface-elevated: #1b1b20;
+  --input-bg: #0d0d10;
+  --border: #27272a;
+  --border-strong: #3f3f46;
+  --text: #fafafa;
+  --text-secondary: #d4d4d8;
+  --text-muted: #8e8e98;
+  --accent: #ff6b00;
+  --accent-bright: #ff8a1f;
+  --accent-soft: rgba(255, 107, 0, 0.16);
   --safe: #22c55e;
   --safe-bg: rgba(34, 197, 94, 0.14);
   --safe-border: rgba(34, 197, 94, 0.38);
-  --warn: #f59e0b;
-  --warn-bg: rgba(245, 158, 11, 0.14);
-  --warn-border: rgba(245, 158, 11, 0.40);
+  --warn: #facc15;
+  --warn-bg: rgba(250, 204, 21, 0.15);
+  --warn-border: rgba(250, 204, 21, 0.42);
   --danger: #f43f5e;
   --danger-bg: rgba(244, 63, 94, 0.15);
   --danger-border: rgba(244, 63, 94, 0.42);
@@ -64,7 +65,7 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(7, 13, 14, 0.88);
+  background: rgba(9, 9, 11, 0.90);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
 }
@@ -95,7 +96,7 @@ a:hover {
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  border: 1px solid rgba(56, 189, 248, 0.35);
+  border: 1px solid rgba(255, 107, 0, 0.45);
 }
 
 .nav-links {
@@ -140,7 +141,7 @@ a:hover {
 
 .lang-btn.active {
   background: var(--accent);
-  color: #0b1120;
+  color: #ffffff;
 }
 
 /* Language Visibility Toggle (TR / EN / DE / ES / AR) */
@@ -194,8 +195,8 @@ html[dir="rtl"] .mono-box {
   position: relative;
   padding: 72px 0 56px;
   background:
-    radial-gradient(640px 360px at 18% 0%, rgba(16, 185, 129, 0.14), transparent 70%),
-    radial-gradient(640px 360px at 85% 10%, rgba(56, 189, 248, 0.16), transparent 70%);
+    radial-gradient(660px 380px at 18% 0%, rgba(255, 107, 0, 0.18), transparent 70%),
+    radial-gradient(620px 360px at 85% 12%, rgba(255, 138, 31, 0.12), transparent 70%);
 }
 
 .hero-grid {
@@ -211,9 +212,9 @@ html[dir="rtl"] .mono-box {
   gap: 8px;
   padding: 7px 14px;
   border-radius: 999px;
-  background: var(--safe-bg);
-  border: 1px solid var(--safe-border);
-  color: var(--safe);
+  background: var(--accent-soft);
+  border: 1px solid rgba(255, 107, 0, 0.44);
+  color: #ff9a42;
   font-size: 12.5px;
   font-weight: 700;
   margin-bottom: 18px;
@@ -223,8 +224,8 @@ html[dir="rtl"] .mono-box {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--safe);
-  box-shadow: 0 0 8px var(--safe);
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
 }
 
 .hero h1 {
@@ -236,7 +237,7 @@ html[dir="rtl"] .mono-box {
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, #34d399 0%, #38bdf8 100%);
+  background: linear-gradient(135deg, #ff6b00 0%, #ffa347 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -276,8 +277,9 @@ html[dir="rtl"] .mono-box {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #14d8a6, #0ea5a0);
-  color: #041612;
+  background: linear-gradient(135deg, #ff6b00, #ea580c);
+  color: #ffffff;
+  box-shadow: 0 10px 28px rgba(255, 107, 0, 0.28);
 }
 
 .btn-secondary {
@@ -316,13 +318,13 @@ html[dir="rtl"] .mono-box {
 }
 
 .hero-emblem-card {
-  background: linear-gradient(160deg, #111c36 0%, #0d1426 100%);
+  background: linear-gradient(160deg, #16161b 0%, #0e0e11 100%);
   border: 1px solid var(--border-strong);
   border-radius: 28px;
   padding: 28px;
   width: 100%;
   max-width: 400px;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
 }
 
 .hero-emblem-top {
@@ -336,7 +338,7 @@ html[dir="rtl"] .mono-box {
   width: 64px;
   height: 64px;
   border-radius: 16px;
-  border: 1px solid rgba(56, 189, 248, 0.4);
+  border: 1px solid rgba(255, 107, 0, 0.45);
 }
 
 .demo-score-box {
@@ -392,7 +394,7 @@ html[dir="rtl"] .mono-box {
 
 .progress-track {
   height: 8px;
-  background: #1e293b;
+  background: #27272a;
   border-radius: 999px;
   overflow: hidden;
   margin-bottom: 12px;
@@ -415,7 +417,7 @@ html[dir="rtl"] .mono-box {
 .mono-box {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 12px;
-  background: #080d1a;
+  background: #0a0a0c;
   border: 1px solid var(--border);
   border-radius: 10px;
   padding: 9px 11px;
@@ -444,7 +446,7 @@ html[dir="rtl"] .mono-box {
 }
 
 .section-alt {
-  background: rgba(17, 24, 39, 0.55);
+  background: #101013;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
@@ -501,7 +503,7 @@ html[dir="rtl"] .mono-box {
   height: 42px;
   border-radius: 12px;
   background: var(--accent-soft);
-  border: 1px solid rgba(56, 189, 248, 0.3);
+  border: 1px solid rgba(255, 107, 0, 0.36);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -550,7 +552,7 @@ html[dir="rtl"] .mono-box {
 
 .platform-btn.active {
   background: var(--accent);
-  color: #0b1120;
+  color: #ffffff;
 }
 
 .phones-grid {
@@ -570,12 +572,12 @@ html[dir="rtl"] .mono-box {
 .phone-frame {
   width: 100%;
   max-width: 360px;
-  background: #060d0e;
+  background: #09090b;
   border: 1.5px solid var(--border-strong);
   border-radius: 26px;
   padding: 0;
   overflow: hidden;
-  box-shadow: 0 22px 46px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 22px 46px rgba(0, 0, 0, 0.52);
   position: relative;
   cursor: zoom-in;
   transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
@@ -584,7 +586,7 @@ html[dir="rtl"] .mono-box {
 .phone-frame:hover {
   transform: translateY(-5px);
   border-color: var(--accent);
-  box-shadow: 0 26px 56px rgba(20, 216, 166, 0.22);
+  box-shadow: 0 26px 56px rgba(255, 107, 0, 0.25);
 }
 
 .phone-frame.ios {
@@ -594,7 +596,7 @@ html[dir="rtl"] .mono-box {
 .phone-screen-real {
   border-radius: 24px;
   overflow: hidden;
-  background: #070d0e;
+  background: #09090b;
   position: relative;
 }
 
@@ -612,9 +614,9 @@ html[dir="rtl"] .mono-box {
   position: absolute;
   right: 10px;
   bottom: 10px;
-  background: rgba(11, 17, 32, 0.82);
-  border: 1px solid rgba(56, 189, 248, 0.4);
-  color: #f8fafc;
+  background: rgba(9, 9, 11, 0.88);
+  border: 1px solid rgba(255, 107, 0, 0.55);
+  color: #ffffff;
   font-size: 10.5px;
   font-weight: 700;
   padding: 4px 8px;
@@ -842,8 +844,8 @@ html[dir="rtl"] .mono-box {
   padding: 5px 12px;
   border-radius: 999px;
   background: var(--accent-soft);
-  border: 1px solid rgba(20, 216, 166, 0.35);
-  color: var(--accent);
+  border: 1px solid rgba(255, 107, 0, 0.42);
+  color: #ff9a42;
   font-size: 12px;
   font-weight: 800;
 }
@@ -897,8 +899,8 @@ html[dir="rtl"] .mono-box {
 
 /* Privacy Banner */
 .privacy-banner {
-  background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(56, 189, 248, 0.08));
-  border: 1px solid var(--safe-border);
+  background: linear-gradient(135deg, rgba(255, 107, 0, 0.12), rgba(255, 255, 255, 0.03));
+  border: 1px solid rgba(255, 107, 0, 0.38);
   border-radius: 24px;
   padding: 34px;
   display: grid;
@@ -1042,7 +1044,7 @@ html[dir="rtl"] .mono-box {
   text-decoration: none;
   transform: translateY(-2px);
   border-color: var(--accent);
-  box-shadow: 0 18px 40px rgba(20, 216, 166, 0.12);
+  box-shadow: 0 18px 40px rgba(255, 107, 0, 0.18);
 }
 
 .store-icon-box {
@@ -1050,7 +1052,7 @@ html[dir="rtl"] .mono-box {
   height: 52px;
   border-radius: 14px;
   background: var(--accent-soft);
-  border: 1px solid rgba(20, 216, 166, 0.35);
+  border: 1px solid rgba(255, 107, 0, 0.42);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1082,9 +1084,9 @@ html[dir="rtl"] .mono-box {
   margin-top: 6px;
   font-size: 11px;
   font-weight: 800;
-  color: var(--accent);
+  color: #ff9a42;
   background: var(--accent-soft);
-  border: 1px solid rgba(20, 216, 166, 0.35);
+  border: 1px solid rgba(255, 107, 0, 0.42);
   padding: 3px 9px;
   border-radius: 999px;
 }
@@ -1105,7 +1107,7 @@ html[dir="rtl"] .mono-box {
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
-  background: #080d18;
+  background: #070709;
   padding: 36px 0;
 }
 

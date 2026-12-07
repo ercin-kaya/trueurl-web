@@ -79,7 +79,7 @@
       'scr.kicker': 'Mobil Uygulama Arayüzü',
       'scr.title': 'Android & iOS Deneyimi',
       'scr.sub':
-        'Obsidyen Karbon & Zümrüt-Turkuaz özgün tasarım. Tam boy Ultra HD incelemek için herhangi bir ekrana tıklayın.',
+        'Mat Siyah, Siber Turuncu & Saf Beyaz özgün tasarım (varsayılan Açık Tema + Koyu Tema). Tam boy Ultra HD incelemek için herhangi bir ekrana tıklayın.',
       'scr.zoom': 'HD Büyüt',
       'lb.prev': '← Önceki',
       'lb.close': 'Kapat (ESC)',
@@ -175,7 +175,7 @@
       'scr.kicker': 'Mobile App Interface',
       'scr.title': 'Android & iOS Experience',
       'scr.sub':
-        'Signature Obsidian Carbon & Emerald-Teal design. Click any screen to inspect in full Ultra HD.',
+        'Signature Matte Black, Cyber Orange & Crisp White design (Light default + Dark mode). Click any screen to inspect in full Ultra HD.',
       'scr.zoom': 'Zoom HD',
       'lb.prev': '← Prev',
       'lb.close': 'Close (ESC)',
@@ -271,7 +271,7 @@
       'scr.kicker': 'Mobile Benutzeroberfläche',
       'scr.title': 'Android & iOS Erlebnis',
       'scr.sub':
-        'Eigenständiges Obsidian-Carbon & Smaragd-Türkis Design. Klicke auf eine Ansicht für volle Ultra-HD-Größe.',
+        'Eigenständiges Mattschwarz, Cyber-Orange & Reinweiß Design (Standard Hellmodus + Dunkelmodus). Klicke auf eine Ansicht für volle Ultra-HD-Größe.',
       'scr.zoom': 'HD Zoom',
       'lb.prev': '← Zurück',
       'lb.close': 'Schließen (ESC)',
@@ -367,7 +367,7 @@
       'scr.kicker': 'Interfaz móvil',
       'scr.title': 'Experiencia Android e iOS',
       'scr.sub':
-        'Diseño exclusivo Obsidiana Carbón y Esmeralda-Turquesa. Toca cualquier pantalla para verla en Ultra HD.',
+        'Diseño exclusivo Negro Mate, Naranja Cyber y Blanco Puro (Modo Claro por defecto + Oscuro). Toca cualquier pantalla para verla en Ultra HD.',
       'scr.zoom': 'Ampliar HD',
       'lb.prev': '← Anterior',
       'lb.close': 'Cerrar (ESC)',
@@ -463,7 +463,7 @@
       'scr.kicker': 'واجهة التطبيق',
       'scr.title': 'تجربة Android و iOS',
       'scr.sub':
-        'تصميم فاخر بوضع ليلي ونهاري. اضغط على أي شاشة لعرضها بدقة Ultra HD كاملة.',
+        'تصميم فاخر بالأسود المطفي والبرتقالي والأبيض النقي (المظهر الفاتح افتراضياً + الداكن). اضغط على أي شاشة لعرضها بدقة Ultra HD كاملة.',
       'scr.zoom': 'تكبير HD',
       'lb.prev': 'السابق →',
       'lb.close': 'إغلاق (ESC)',
