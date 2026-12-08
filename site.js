@@ -88,7 +88,8 @@
       'dl.title': 'TrueURL\'yi İndir',
       'dl.sub':
         'Temel sürüm her zaman %100 ücretsiz ve reklamsız. Mağaza onayları tamamlanır tamamlanmaz doğrudan indirebilirsiniz.',
-      'dl.status': 'Mağaza Onayında • Yakında',
+      'dl.status': 'Kapalı Testte • Yakında',
+      'dl.liveIos': 'Yayında • Hemen İndir',
       'dl.notePrefix': 'Destek ve erken test talepleri için:',
       'priv.kicker': 'Önce Gizlilik Mimarisi',
       'priv.title': 'Verileriniz Cihazınızdan Asla Dışarı Çıkmaz',
@@ -184,7 +185,8 @@
       'dl.title': 'Download TrueURL',
       'dl.sub':
         'Core protection is always 100% free and ad-free. Direct store links will go live below as soon as store review completes.',
-      'dl.status': 'In Review • Coming Soon',
+      'dl.status': 'Closed Beta • Coming Soon',
+      'dl.liveIos': 'Live Now • Download',
       'dl.notePrefix': 'For support or early beta inquiries:',
       'priv.kicker': 'Privacy-First Architecture',
       'priv.title': 'Your Data Never Leaves Your Device',
@@ -280,7 +282,8 @@
       'dl.title': 'TrueURL herunterladen',
       'dl.sub':
         'Der Basisschutz bleibt immer 100 % kostenlos und werbefrei. Direkte Store-Links erscheinen hier direkt nach der Freigabe.',
-      'dl.status': 'In Prüfung • Demnächst',
+      'dl.status': 'Geschlossene Beta • Bald',
+      'dl.liveIos': 'Jetzt verfügbar',
       'dl.notePrefix': 'Für Support oder frühe Tests:',
       'priv.kicker': 'Datenschutz-Architektur',
       'priv.title': 'Deine Daten verlassen niemals dein Gerät',
@@ -376,7 +379,8 @@
       'dl.title': 'Descargar TrueURL',
       'dl.sub':
         'La protección principal siempre será 100 % gratuita y sin anuncios. Los enlaces oficiales se activarán aquí tras la aprobación.',
-      'dl.status': 'En revisión • Próximamente',
+      'dl.status': 'Beta cerrada • Pronto',
+      'dl.liveIos': 'Disponible ahora',
       'dl.notePrefix': 'Para soporte o pruebas anticipadas:',
       'priv.kicker': 'Arquitectura de privacidad primero',
       'priv.title': 'Tus datos nunca salen de tu dispositivo',
@@ -472,7 +476,8 @@
       'dl.title': 'حمّل TrueURL',
       'dl.sub':
         'الحماية الأساسية مجانية 100% وخالية من الإعلانات دائماً. ستتفعّل روابط المتاجر الرسمية هنا فور اعتماد النشر.',
-      'dl.status': 'قيد المراجعة • قريباً',
+      'dl.status': 'اختبار مغلق • قريباً',
+      'dl.liveIos': 'متوفر الآن • حمّل التطبيق',
       'dl.notePrefix': 'للدعم أو طلبات التجربة المبكرة:',
       'priv.kicker': 'معمارية الخصوصية أولاً',
       'priv.title': 'بياناتك لا تغادر هاتفك أبداً',
