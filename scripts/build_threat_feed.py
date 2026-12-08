@@ -21,12 +21,25 @@ import urllib.parse
 import urllib.request
 
 FEEDS = [
-    ("USOM (BTK)", "https://www.usom.gov.tr/url-list.txt"),
-    ("URLhaus (abuse.ch)", "https://urlhaus.abuse.ch/downloads/hostfile/"),
-    ("OpenPhish", "https://openphish.com/feed.txt"),
+    (
+        "USOM (BTK)",
+        "https://raw.githubusercontent.com/elliotwutingfeng/USOM-Blocklists/main/urls_pihole.txt",
+        40_000,
+    ),
+    (
+        "OpenPhish",
+        "https://openphish.com/feed.txt",
+        10_000,
+    ),
+    (
+        "HaGeZi TIF",
+        "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/tif.mini.txt",
+        45_000,
+    ),
     (
         "Phishing.Database",
         "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt",
+        45_000,
     ),
 ]
 
@@ -109,13 +122,13 @@ def main() -> None:
     seen: set[str] = set()
     active_sources: list[str] = []
 
-    # Priority order: 100% of USOM (BTK), URLhaus, OpenPhish first, then fill up to cap from Phishing.Database
-    for name, url in FEEDS:
+    # Priority order with per-feed budget so USOM (TR) + OpenPhish + HaGeZi TIF + Phishing.Database all contribute
+    for name, url, feed_cap in FEEDS:
         try:
             lines = fetch_feed(url)
             added = 0
             for line in lines:
-                if len(ordered_domains) >= max_domains:
+                if len(ordered_domains) >= max_domains or added >= feed_cap:
                     break
                 d = extract_domain(line)
                 if d and d not in seen:
