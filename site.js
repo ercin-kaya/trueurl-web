@@ -31,8 +31,9 @@
       'hero.cardSub': 'Çevrimdışı Link Analiz Motoru',
       'hero.scoreLbl': 'Risk Skoru',
       'hero.highRisk': 'Yüksek Risk',
+      'hero.demoUrl': 'https://banka-guvenlik.com.giris.dogrulama.xyz/onay',
       'hero.verdictTitle': 'Yüksek Riskli Tehdit Tespit Edildi (5 bulgu)',
-      'hero.verdictBody': 'Marka Taklidi Şüphesi: Garanti BBVA • Alt alan adı içine gizlenmiş sahte domain',
+      'hero.verdictBody': 'Şüpheli Finansal Taklit • Alt alan adı içine gizlenmiş sahte domain & riskli uzantı',
       'feat.kicker': 'Gelişmiş Çevrimdışı Analiz Motoru',
       'feat.title': 'Oltalama Tuzaklarını Cihaz İçinde Yakalar',
       'feat.sub':
@@ -48,7 +49,7 @@
         '?redirect=, ?url=, ?next= parametrelerinin içine URL-encoded veya Base64 ile gizlenmiş hedef bağlantıları cihaz içinde çözer.',
       'feat.f4t': 'Marka Taklidi & Aşırı Alt Alan Adı',
       'feat.f4b':
-        'garanti.com.giris.dogrulama.xyz gibi alt alan adı katmanlarını, benzer yazımları (typosquatting) ve bilinen resmi alan adlarını çevrimdışı karşılaştırır.',
+        'banka-guvenlik.com.giris.dogrulama.xyz gibi alt alan adı katmanlarını, benzer yazımları (typosquatting) ve bilinen resmi alan adlarını çevrimdışı karşılaştırır.',
       'feat.f5t': 'Ücretsiz Hosting, IP, Port & Entropi',
       'feat.f5b':
         'web.app / pages.dev / duckdns.org gibi ücretsiz hosting istismarını, doğrudan/gizlenmiş IP adreslerini, riskli portları ve URL Shannon entropisini yakalar.',
@@ -128,8 +129,9 @@
       'hero.cardSub': 'Offline Link Analysis Engine',
       'hero.scoreLbl': 'Risk Score',
       'hero.highRisk': 'High Risk',
+      'hero.demoUrl': 'https://mybank-secure.com.login.verify-check.xyz/auth',
       'hero.verdictTitle': 'High-Risk Threat Signals Detected (5 findings)',
-      'hero.verdictBody': 'Brand Impersonation: Garanti BBVA • Fake domain embedded in subdomain',
+      'hero.verdictBody': 'Deceptive Banking Lure • Fake domain embedded in subdomain & high-risk TLD',
       'feat.kicker': 'Advanced Offline Analysis Engine',
       'feat.title': 'Catches Phishing Tricks Purely On-Device',
       'feat.sub':
@@ -225,8 +227,9 @@
       'hero.cardSub': 'Offline-Link-Analyse-Engine',
       'hero.scoreLbl': 'Risikowert',
       'hero.highRisk': 'Hohes Risiko',
+      'hero.demoUrl': 'https://meinbank-sicher.de.login.pruefung.xyz/konto',
       'hero.verdictTitle': 'Hohe Gefahrensignale erkannt (5 Befunde)',
-      'hero.verdictBody': 'Markenimitation: Garanti BBVA • Gefälschte Domain in Subdomain eingebettet',
+      'hero.verdictBody': 'Täuschende Banking-Falle • Gefälschte Domain in Subdomain eingebettet',
       'feat.kicker': 'Fortschrittliche Offline-Analyse',
       'feat.title': 'Erkennt Phishing-Tricks komplett lokal',
       'feat.sub':
@@ -322,8 +325,9 @@
       'hero.cardSub': 'Motor offline de análisis URL',
       'hero.scoreLbl': 'Nivel de riesgo',
       'hero.highRisk': 'Alto riesgo',
+      'hero.demoUrl': 'https://mibanco-seguro.es.acceso.verificacion.xyz/login',
       'hero.verdictTitle': 'Señales de alto riesgo detectadas (5 hallazgos)',
-      'hero.verdictBody': 'Suplantación de marca: Garanti BBVA • Dominio falso oculto en subdominio',
+      'hero.verdictBody': 'Señuelo bancario falso • Dominio engañoso oculto en subdominio',
       'feat.kicker': 'Motor avanzado sin conexión',
       'feat.title': 'Detecta trampas de phishing en tu teléfono',
       'feat.sub':
@@ -419,8 +423,9 @@
       'hero.cardSub': 'محرك تحليل الروابط بدون إنترنت',
       'hero.scoreLbl': 'مستوى الخطورة',
       'hero.highRisk': 'خطورة عالية',
+      'hero.demoUrl': 'https://mybank-secure.com.verify.login-check.xyz/auth',
       'hero.verdictTitle': 'تم رصد مؤشرات خطورة عالية (5 نتائج)',
-      'hero.verdictBody': 'اشتباه انتحال علامة تجارية • نطاق مزيف مخفي داخل نطاق فرعي',
+      'hero.verdictBody': 'انتحال موقع مصرفي • نطاق مزيف مخفي داخل نطاق فرعي وامتداد عالي الخطورة',
       'feat.kicker': 'محرك تحليل متقدم بدون إنترنت',
       'feat.title': 'يكشف حيل التصيد داخل جهازك فوراً',
       'feat.sub':
