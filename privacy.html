@@ -41,7 +41,7 @@
         <h1>Gizlilik Politikası</h1>
         <div class="doc-meta">
           Uygulama: <strong>TrueURL</strong> • Geliştirici İletişim:
-          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Son Güncelleme: 07 Aralık 2026
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Son Güncelleme: 10 Aralık 2026
         </div>
 
         <div class="callout-safe">
@@ -56,11 +56,12 @@
           uzak sunucu, bulut veritabanı, analitik aracı veya üçüncü taraf reklam/takip SDK'sı kullanmaz.
         </p>
 
-        <h2>2. URL ve Mesaj Analizi Nasıl Çalışır?</h2>
+        <h2>2. URL ve Mesaj Analizi &amp; Tek Yönlü Tehdit İndeksi</h2>
         <p>
           Uygulamaya yapıştırdığınız, paylaştığınız veya Link Kalkanı üzerinden kontrol ettiğiniz tüm URL'ler
-          ve metinler yalnızca cihazınızın kendi işlemcisi ve belleği içinde analiz edilir. Uygulama, URL
-          analizi sırasında arka planda herhangi bir ağ isteği (HTTP/HTTPS, API çağrısı) gerçekleştirmez.
+          ve metinler yalnızca cihazınızın kendi işlemcisi ve belleği içinde analiz edilir. Taradığınız hiçbir
+          URL, mesaj veya cihaz kimliği dışarıya gönderilmez. Uygulama, çevrimdışı korumayı güncel tutmak için
+          yalnızca tek yönlü sıkıştırılmış <em>TrueURL Threat Index</em> imza paketini cihazınıza indirir.
         </p>
 
         <h2>3. Cihaz İçi Yerel Depolama</h2>
@@ -81,19 +82,20 @@
           an kapatılabilir.
         </p>
 
-        <h2>5. Kamera İzni (Çevrimdışı QR Kod Tarama)</h2>
+        <h2>5. Kamera İzni (Çevrimdışı QR &amp; Yazılı URL Okuma / OCR)</h2>
         <p>
-          Kamera erişimi yalnızca siz <strong>QR Kamera</strong> sekmesini açtığınızda ve izin verdiğinizde
-          cihaz içinde anlık QR kod okumak için kullanılır. Hiçbir fotoğraf veya video karesi kaydedilmez,
-          depolanmaz veya herhangi bir sunucuya iletilmez; mikrofon (ses kaydı) izni talep edilmez.
+          Kamera erişimi yalnızca siz <strong>QR Kamera</strong> veya <strong>Kameradan URL</strong> özelliğini
+          açtığınızda ve izin verdiğinizde cihaz içinde çevrimdışı QR kod ve yazılı URL okumak (OCR) için
+          kullanılır. Hiçbir fotoğraf veya video karesi kaydedilmez, depolanmaz veya herhangi bir sunucuya
+          iletilmez; mikrofon (ses kaydı) izni talep edilmez.
         </p>
 
-        <h2>6. Kullanıcı Kontrollü Harici Bağlantılar (WHOIS / SSL / VirusTotal / Tarayıcı)</h2>
+        <h2>6. Kullanıcı Kontrollü Harici Sorgular (RDAP / Safe X-Ray / WHOIS / SSL / Tarayıcı)</h2>
         <p>
-          TrueURL içinde yer alan harici sorgu butonlarına (WHOIS, SSL crt.sh, VirusTotal, DNS, Google Safe
-          Browsing) veya Link Kalkanı'ndaki <em>"Tarayıcıda Aç"</em> butonuna <strong>bilinçli olarak
-          dokunduğunuzda</strong>, cihazınızın varsayılan web tarayıcısı ilgili adresi açar. Bu aşamadan
-          sonra ziyaret ettiğiniz harici web siteleri kendi gizlilik politikalarına tabidir.
+          Yalnızca siz ilgili butona <strong>bilinçli olarak dokunduğunuzda</strong> isteğe bağlı Alan Adı Yaşı
+          (RDAP) veya JavaScript ve çerez kapalı <em>Siteye Girmeden Röntgen (Safe X-Ray)</em> kontrolü çalışır
+          ya da harici doğrulama servisleri (WHOIS, SSL crt.sh, VirusTotal, ETBİS, Şikayetvar, Trustpilot)
+          cihazınızın tarayıcısında açılır. Ziyaret ettiğiniz harici siteler kendi gizlilik politikalarına tabidir.
         </p>
 
         <h2>7. Çocukların Gizliliği</h2>
@@ -115,7 +117,7 @@
         <h1>Privacy Policy</h1>
         <div class="doc-meta">
           App: <strong>TrueURL</strong> • Developer Contact:
-          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Last Updated: December 7, 2026
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Last Updated: December 10, 2026
         </div>
 
         <div class="callout-safe">
@@ -130,11 +132,12 @@
           crash trackers, or advertising SDKs.
         </p>
 
-        <h2>2. On-Device URL &amp; Message Analysis</h2>
+        <h2>2. On-Device Analysis &amp; One-Way Offline Threat Index</h2>
         <p>
           All URLs and text pasted into TrueURL, shared via the OS Share menu, or checked through Link Guard
-          are inspected strictly inside your device's local memory. The app performs zero background network
-          requests during URL analysis.
+          are inspected strictly inside your device's local memory. Zero scanned URLs, messages, or device
+          identifiers are ever sent off-device. To keep offline protection fresh, TrueURL performs only a
+          one-way download of the compressed <em>TrueURL Threat Index</em> pack.
         </p>
 
         <h2>3. Local On-Device Storage</h2>
@@ -155,18 +158,20 @@
           anytime in Settings.
         </p>
 
-        <h2>5. Camera Permission (Offline QR Code Scanning)</h2>
+        <h2>5. Camera Permission (Offline QR &amp; Camera URL OCR)</h2>
         <p>
-          Camera access is used strictly on-device when you open the <strong>QR Camera</strong> tab and grant
-          permission, solely to decode QR codes locally before opening links. No photos or video frames are ever
-          saved, stored, or transmitted to any server, and microphone/audio recording permission is never requested.
+          Camera access is used strictly on-device when you open the <strong>QR Camera</strong> or
+          <strong>Camera URL</strong> feature and grant permission, solely to decode QR codes or read printed/on-screen
+          URLs offline via on-device OCR. No photos or video frames are ever saved, stored, or transmitted to any
+          server, and microphone/audio recording permission is never requested.
         </p>
 
-        <h2>6. User-Initiated External Links (WHOIS / SSL / VirusTotal / Browser)</h2>
+        <h2>6. User-Initiated Checks (RDAP / Safe X-Ray / WHOIS / SSL / Browser)</h2>
         <p>
-          If you explicitly tap an external lookup shortcut (WHOIS, crt.sh SSL, VirusTotal, DNS, Google Safe
-          Browsing) or choose <em>"Open in Browser"</em> inside Link Guard, your device's web browser opens
-          that URL. External websites you visit are governed by their own respective privacy policies.
+          Only when you explicitly tap an optional inspection button does TrueURL run an on-demand Domain Age
+          (RDAP) lookup, a zero-JS / zero-cookie <em>Safe X-Ray</em> preview, or open an external lookup page
+          (WHOIS, crt.sh SSL, VirusTotal, Trustpilot, ScamAdviser) in your device browser. External websites
+          are governed by their own privacy policies.
         </p>
 
         <h2>7. Children's Privacy</h2>
@@ -188,7 +193,7 @@
         <h1>Datenschutzerklärung</h1>
         <div class="doc-meta">
           App: <strong>TrueURL</strong> • Entwicklerkontakt:
-          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Letzte Aktualisierung: 7. Dezember 2026
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Letzte Aktualisierung: 10. Dezember 2026
         </div>
 
         <div class="callout-safe">
@@ -204,11 +209,12 @@
           Crash-Tracking- oder Werbe-SDKs von Drittanbietern.
         </p>
 
-        <h2>2. Lokale URL- &amp; Nachrichtenanalyse auf dem Gerät</h2>
+        <h2>2. Lokale Analyse &amp; Einweg-Bedrohungsindex</h2>
         <p>
-          Alle URLs und Texte, die Sie in TrueURL einfügen, über das Teilen-Menü übergeben oder über den
-          Link-Schutz prüfen, werden ausschließlich im lokalen Arbeitsspeicher Ihres Geräts ausgewertet.
-          Während der Analyse sendet die App keinerlei Netzwerkanfragen im Hintergrund.
+          Alle URLs und Texte, die Sie in TrueURL einfügen, teilen oder über den Link-Schutz prüfen, werden
+          ausschließlich im lokalen Arbeitsspeicher Ihres Geräts ausgewertet. Kein geprüfter Link und keine
+          Gerätekennung verlassen jemals Ihr Gerät. Zur Aktualisierung des Offline-Schutzes lädt TrueURL nur
+          das komprimierte Einweg-Paket <em>TrueURL Threat Index</em> herunter.
         </p>
 
         <h2>3. Lokale Speicherung auf dem Gerät</h2>
@@ -229,19 +235,18 @@
           in den Einstellungen abschalten.
         </p>
 
-        <h2>5. Kamerazugriff (Offline-QR-Code-Scanner)</h2>
+        <h2>5. Kamerazugriff (Offline-QR- &amp; Kamera-URL-OCR)</h2>
         <p>
-          Der Kamerazugriff wird ausschließlich lokal auf Ihrem Gerät genutzt, wenn Sie den Tab
-          <strong>QR-Kamera</strong> öffnen und die Berechtigung erteilen, um QR-Codes vor dem Öffnen von Links
-          offline auszulesen. Fotos oder Videobilder werden weder gespeichert noch übertragen; Mikrofon- oder
-          Audioaufnahmen werden nicht angefordert.
+          Der Kamerazugriff wird ausschließlich lokal genutzt, wenn Sie <strong>QR-Kamera</strong> oder
+          <strong>Kamera-URL</strong> öffnen, um QR-Codes oder gedruckte/Bildschirm-URLs per Offline-OCR
+          auszulesen. Fotos werden weder gespeichert noch übertragen; Mikrofonrechte werden nicht angefordert.
         </p>
 
-        <h2>6. Vom Nutzer ausgelöste externe Links (WHOIS / SSL / VirusTotal / Browser)</h2>
+        <h2>6. Vom Nutzer ausgelöste Prüfungen (RDAP / Röntgen-Check / WHOIS / Browser)</h2>
         <p>
-          Wenn Sie bewusst auf eine externe Prüfschaltfläche (WHOIS, crt.sh SSL, VirusTotal, DNS, Google Safe
-          Browsing) oder im Link-Schutz auf <em>„Im Browser öffnen“</em> tippen, öffnet der Standardbrowser Ihres
-          Geräts diese Adresse. Für externe Websites gelten die jeweiligen Datenschutzerklärungen der Betreiber.
+          Nur wenn Sie aktiv darauf tippen, führt TrueURL eine optionale Domain-Alter-Prüfung (RDAP), einen
+          <em>Röntgen-Check</em> ohne JavaScript/Cookies aus oder öffnet externe Prüfseiten (WHOIS, SSL,
+          VirusTotal, Trustpilot) in Ihrem Browser.
         </p>
 
         <h2>7. Datenschutz für Kinder</h2>
@@ -263,7 +268,7 @@
         <h1>Política de Privacidad</h1>
         <div class="doc-meta">
           Aplicación: <strong>TrueURL</strong> • Contacto del desarrollador:
-          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Última actualización: 7 de diciembre de 2026
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Última actualización: 10 de diciembre de 2026
         </div>
 
         <div class="callout-safe">
@@ -279,11 +284,12 @@
           ni publicidad de terceros.
         </p>
 
-        <h2>2. Análisis local de URL y mensajes en tu dispositivo</h2>
+        <h2>2. Análisis local e índice offline unidireccional</h2>
         <p>
-          Todas las URL y textos que pegas en TrueURL, compartes desde el menú del sistema o revisas mediante el
-          Escudo de Enlaces se inspeccionan estrictamente en la memoria local de tu dispositivo. La aplicación no
-          realiza ninguna solicitud de red en segundo plano durante el análisis.
+          Todas las URL y textos que analizas en TrueURL se inspeccionan estrictamente en la memoria local de
+          tu dispositivo. Nunca se envía ninguna URL escaneada ni identificador de dispositivo a servidores.
+          Para mantener actualizada la protección sin conexión, TrueURL descarga únicamente el paquete
+          comprimido unidireccional <em>TrueURL Threat Index</em>.
         </p>
 
         <h2>3. Almacenamiento local en el dispositivo</h2>
@@ -304,20 +310,18 @@
           desde Ajustes.
         </p>
 
-        <h2>5. Permiso de cámara (Escaneo de códigos QR sin conexión)</h2>
+        <h2>5. Permiso de cámara (QR y lectura OCR de URLs offline)</h2>
         <p>
-          El acceso a la cámara se utiliza estrictamente dentro de tu dispositivo cuando abres la pestaña
-          <strong>Cámara QR</strong> y concedes el permiso, únicamente para leer códigos QR sin conexión antes de
-          abrir enlaces. Nunca se guardan ni transmiten fotos o vídeos a ningún servidor y no se solicita permiso
-          de micrófono.
+          El acceso a la cámara se usa estrictamente en tu dispositivo al abrir <strong>Cámara QR</strong> o
+          <strong>URL cámara</strong> para leer códigos QR o URLs impresas/en pantalla mediante OCR sin conexión.
+          Nunca se guardan ni transmiten fotos y no se solicita permiso de micrófono.
         </p>
 
-        <h2>6. Enlaces externos iniciados por el usuario (WHOIS / SSL / VirusTotal / Navegador)</h2>
+        <h2>6. Consultas iniciadas por el usuario (RDAP / Rayos X / WHOIS / Navegador)</h2>
         <p>
-          Si pulsas voluntariamente un acceso directo de consulta externa (WHOIS, crt.sh SSL, VirusTotal, DNS,
-          Google Safe Browsing) o eliges <em>«Abrir en el navegador»</em> en el Escudo de Enlaces, el navegador web
-          de tu dispositivo abrirá esa dirección. Los sitios web externos se rigen por sus propias políticas de
-          privacidad.
+          Solo cuando tocas voluntariamente un botón opcional, TrueURL ejecuta la consulta RDAP de antigüedad,
+          la vista previa <em>Rayos X seguro</em> sin JavaScript ni cookies, o abre servicios externos (WHOIS,
+          SSL, VirusTotal, Trustpilot) en el navegador de tu dispositivo.
         </p>
 
         <h2>7. Privacidad de menores</h2>
@@ -339,7 +343,7 @@
         <h1>سياسة الخصوصية</h1>
         <div class="doc-meta">
           التطبيق: <strong>TrueURL</strong> • تواصل المطور:
-          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • آخر تحديث: 7 ديسمبر 2026
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • آخر تحديث: 10 ديسمبر 2026
         </div>
 
         <div class="callout-safe">
@@ -353,10 +357,11 @@
           أي خادم خارجي أو قاعدة بيانات سحابية، ولا يتضمن أي أدوات تحليلات أو تتبع أعطال أو حزم إعلانات تابعة لجهات خارجية.
         </p>
 
-        <h2>2. تحليل الروابط والرسائل داخل الجهاز</h2>
+        <h2>2. التحليل المحلي وفهرس التهديدات أحادي الاتجاه</h2>
         <p>
-          يتم فحص جميع الروابط والنصوص التي تلصقها في TrueURL أو تشاركها عبر قائمة المشاركة أو تفحصها عبر درع
-          الروابط حصرياً داخل الذاكرة المحلية لهاتفك. لا يجري التطبيق أي اتصالات شبكة في الخلفية أثناء تحليل الروابط.
+          يتم فحص جميع الروابط والنصوص التي تلصقها أو تشاركها في TrueURL حصرياً داخل الذاكرة المحلية لهاتفك،
+          ولا يُرسل أي رابط مفحوص أو معرّف جهاز خارج هاتفك أبداً. وللحفاظ على تحديث الحماية دون إنترنت، يقوم
+          التطبيق فقط بتنزيل حزمة <em>TrueURL Threat Index</em> المضغوطة أحادية الاتجاه.
         </p>
 
         <h2>3. التخزين المحلي على الجهاز</h2>
@@ -374,17 +379,18 @@
           خيار <em>اكتشاف الحافظة تلقائياً</em>. لا يتم إرسال محتوى الحافظة خارج جهازك مطلقاً ويمكن تعطيل هذا الخيار في أي وقت.
         </p>
 
-        <h2>5. إذن الكاميرا (فحص رموز QR بدون إنترنت)</h2>
+        <h2>5. إذن الكاميرا (فحص QR وقراءة الروابط OCR دون إنترنت)</h2>
         <p>
-          يُستخدم الوصول إلى الكاميرا حصرياً داخل جهازك عند فتح تبويب <strong>كاميرا QR</strong> ومنح الإذن،
-          فقط لقراءة رموز QR محلياً قبل فتح الروابط. لا يتم حفظ أو تخزين أو إرسال أي صور أو مقاطع فيديو إلى
-          أي خادم، ولا يطلب التطبيق إذن الميكروفون أبداً.
+          يُستخدم الوصول إلى الكاميرا حصرياً داخل جهازك عند فتح <strong>كاميرا QR</strong> أو
+          <strong>كاميرا URL</strong> لقراءة رموز QR أو الروابط المكتوبة على الورق والشاشات دون إنترنت. لا يتم
+          حفظ أو إرسال أي صور أبداً، ولا يُطلب إذن الميكروفون.
         </p>
 
-        <h2>6. الروابط الخارجية التي يفتحها المستخدم (WHOIS / SSL / VirusTotal / المتصفح)</h2>
+        <h2>6. الفحوصات الاختيارية بطلب المستخدم (RDAP / الأشعة السينية / WHOIS / المتصفح)</h2>
         <p>
-          عند النقر عمداً على أحد أزرار الفحص الخارجي (WHOIS أو SSL crt.sh أو VirusTotal أو DNS أو التصفح الآمن) أو
-          اختيار <em>«فتح في المتصفح»</em>، يفتح متصفح جهازك تلك الصفحة. وتخضع المواقع الخارجية التي تزورها لسياسات الخصوصية الخاصة بها.
+          فقط عند النقر عمداً على زر اختياري، ينفذ TrueURL فحص عمر النطاق (RDAP) أو معاينة
+          <em>الأشعة السينية الآمنة</em> دون JavaScript أو ملفات تعريف، أو يفتح صفحات التحقق الخارجية
+          (WHOIS، SSL، VirusTotal، Trustpilot) في متصفح جهازك.
         </p>
 
         <h2>7. خصوصية الأطفال</h2>
