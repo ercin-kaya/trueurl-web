@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TrueURL — Gizlilik Politikası / Privacy Policy</title>
-  <meta name="description" content="TrueURL Privacy Policy — 100% offline on-device URL & QR analysis with zero data collection (TR, EN, DE, ES, AR)." />
+  <meta name="description" content="TrueURL Privacy Policy — 100% offline on-device URL, QR, screenshot OCR & SMS analysis with zero URL collection (TR, EN, DE, ES, AR)." />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="stylesheet" href="styles.css" />
   <script src="site.js" defer></script>
@@ -41,19 +41,26 @@
         <h1>Gizlilik Politikası</h1>
         <div class="doc-meta">
           Uygulama: <strong>TrueURL</strong> • Geliştirici İletişim:
-          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Son Güncelleme: 10 Aralık 2026
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Son Güncelleme: 27 Aralık 2026
         </div>
 
         <div class="callout-safe">
-          <strong>Kısa Özet:</strong> TrueURL %100 çevrimdışı çalışır. Kişisel verilerinizi, yapıştırdığınız
-          SMS/WhatsApp mesajlarını veya analiz ettiğiniz bağlantıları <strong>asla toplamaz, saklamaz veya
-          herhangi bir sunucuya göndermez.</strong>
+          <strong>Kısa Özet:</strong> TrueURL %100 çevrimdışı çalışır. Taradığınız bağlantıları,
+          yapıştırdığınız SMS/WhatsApp mesajlarını, seçtiğiniz ekran görüntülerini veya Aile Kalkanı PIN
+          kodunuzu <strong>asla toplamaz, saklamaz veya herhangi bir sunucuya göndermez.</strong>
         </div>
 
-        <h2>1. Topladığımız Veriler</h2>
+        <h2>1. Topladığımız Veriler ve Abonelik Doğrulaması</h2>
         <p>
-          <strong>Hiçbir kişisel veri toplamıyoruz.</strong> TrueURL bir kullanıcı hesabı, giriş ekranı,
-          uzak sunucu, bulut veritabanı, analitik aracı veya üçüncü taraf reklam/takip SDK'sı kullanmaz.
+          TrueURL kullanıcı hesabı, giriş ekranı, uzak içerik sunucusu, analitik aracı veya üçüncü taraf
+          reklam/takip SDK'sı kullanmaz. <strong>Taradığınız hiçbir URL, mesaj, fotoğraf veya kimlik bilgisi
+          toplanmaz.</strong>
+        </p>
+        <p>
+          İsteğe bağlı <strong>TrueURL Pro</strong> aboneliği satın aldığınızda, abonelik yetkisini
+          doğrulamak için yalnızca <strong>Apple App Store / Google Play</strong> ve <strong>RevenueCat</strong>
+          altyapısı üzerinden <em>anonim satın alma makbuzu</em> ve <em>uygulamaya özgü anonim abonelik kimliği</em>
+          işlenir. Bu işlem hiçbir zaman taradığınız bağlantılar, SMS içerikleri veya kişisel kimliğinizle eşleştirilmez.
         </p>
 
         <h2>2. URL ve Mesaj Analizi &amp; Tek Yönlü Tehdit İndeksi</h2>
@@ -66,12 +73,14 @@
 
         <h2>3. Cihaz İçi Yerel Depolama</h2>
         <p>
-          TrueURL yalnızca aşağıdaki bilgileri cihazınızın yerel depolama alanında (<code>AsyncStorage</code>)
+          TrueURL aşağıdaki bilgileri yalnızca cihazınızın yerel depolama alanında (<code>AsyncStorage</code>)
           saklar; bu veriler cihazınızdan asla dışarı çıkmaz:
         </p>
         <ul>
           <li><strong>Tarama Geçmişi:</strong> Daha önce analiz ettiğiniz bağlantıların sonuçları (Ayarlar'dan "Tarama Geçmişini Kaydet" kapatılabilir veya Geçmiş ekranından tek dokunuşla kalıcı olarak silinebilir).</li>
-          <li><strong>Uygulama Tercihleri:</strong> Seçtiğiniz dil (TR/EN/DE/ES/AR/Otomatik), tema (Koyu/Açık/Sistem) ve Link Kalkanı ayarları.</li>
+          <li><strong>Uygulama Tercihleri:</strong> Seçtiğiniz dil (TR/EN/DE/ES/AR/Otomatik), tema (Koyu/Açık/Sistem), Büyük Yazı Modu ve Link Kalkanı ayarları.</li>
+          <li><strong>Aile Kalkanı PIN Kodu:</strong> 4 haneli PIN kodu asla düz metin olarak saklanmaz; yalnızca tuzlanmış (salted) yerel özet (hash) değeri cihazda tutulur.</li>
+          <li><strong>Yerel Pro Önbelleği ve Günlük Sayaç:</strong> Ücretsiz günlük Güvenli Röntgen kullanım sayacı ve önbelleğe alınmış yerel Pro yetki durumu.</li>
         </ul>
 
         <h2>4. Pano (Clipboard) Erişimi</h2>
@@ -82,15 +91,24 @@
           an kapatılabilir.
         </p>
 
-        <h2>5. Kamera İzni (Çevrimdışı QR &amp; Yazılı URL Okuma / OCR)</h2>
+        <h2>5. Kamera ve Fotoğraf Galerisi İzinleri (Çevrimdışı QR &amp; OCR)</h2>
         <p>
           Kamera erişimi yalnızca siz <strong>QR Kamera</strong> veya <strong>Kameradan URL</strong> özelliğini
           açtığınızda ve izin verdiğinizde cihaz içinde çevrimdışı QR kod ve yazılı URL okumak (OCR) için
-          kullanılır. Hiçbir fotoğraf veya video karesi kaydedilmez, depolanmaz veya herhangi bir sunucuya
-          iletilmez; mikrofon (ses kaydı) izni talep edilmez.
+          kullanılır. <strong>Fotoğraf Galerisi</strong> izni yalnızca Pro <em>"Galeriden Seç"</em> özelliğiyle
+          seçtiğiniz tek bir ekran görüntüsünü cihaz içinde çevrimdışı okumak (OCR) amacıyla kullanılır. Hiçbir
+          fotoğraf veya video karesi kaydedilmez, kopyalanmaz veya herhangi bir sunucuya iletilmez; mikrofon
+          (ses kaydı) izni talep edilmez.
         </p>
 
-        <h2>6. Kullanıcı Kontrollü Harici Sorgular (RDAP / Safe X-Ray / WHOIS / SSL / Tarayıcı)</h2>
+        <h2>6. iPhone Otomatik SMS Filtresi (ILMessageFilterExtension)</h2>
+        <p>
+          iPhone'da isteğe bağlı <strong>TrueURL SMS Filtresi</strong>, Apple'ın yerleşik
+          <code>ILMessageFilterExtension</code> çerçevesi ve cihaz içi App Group depolama alanı üzerinden
+          %100 yerel çalışır. Hiçbir SMS metni, gönderen numarası veya mesaj üst verisi cihazınızdan dışarı çıkmaz.
+        </p>
+
+        <h2>7. Kullanıcı Kontrollü Harici Sorgular (RDAP / Safe X-Ray / WHOIS / SSL / Tarayıcı)</h2>
         <p>
           Yalnızca siz ilgili butona <strong>bilinçli olarak dokunduğunuzda</strong> isteğe bağlı Alan Adı Yaşı
           (RDAP) veya JavaScript ve çerez kapalı <em>Siteye Girmeden Röntgen (Safe X-Ray)</em> kontrolü çalışır
@@ -98,13 +116,13 @@
           cihazınızın tarayıcısında açılır. Ziyaret ettiğiniz harici siteler kendi gizlilik politikalarına tabidir.
         </p>
 
-        <h2>7. Çocukların Gizliliği</h2>
+        <h2>8. Çocukların Gizliliği</h2>
         <p>
-          TrueURL hiçbir kullanıcıdan kişisel bilgi toplamadığı için 13 yaş altı çocuklar dahil hiçbir yaş
-          grubuna ait veri işlemez.
+          TrueURL kullanıcıların kişisel verilerini veya mesaj içeriklerini toplamadığı için 13 yaş altı çocuklar
+          dahil hiçbir yaş grubuna ait kişisel veri işlemez.
         </p>
 
-        <h2>8. Değişiklikler ve İletişim</h2>
+        <h2>9. Değişiklikler ve İletişim</h2>
         <p>
           Bu gizlilik politikası güncellendiğinde en güncel sürüm bu sayfada yayımlanır. Gizlilikle ilgili
           her türlü sorunuz için bizimle doğrudan iletişime geçebilirsiniz:
@@ -117,19 +135,26 @@
         <h1>Privacy Policy</h1>
         <div class="doc-meta">
           App: <strong>TrueURL</strong> • Developer Contact:
-          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Last Updated: December 10, 2026
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Last Updated: December 27, 2026
         </div>
 
         <div class="callout-safe">
           <strong>Summary:</strong> TrueURL works 100% offline. We <strong>never collect, transmit, sell,
-          or store</strong> your personal data, pasted SMS/WhatsApp messages, or analyzed URLs on any server.
+          or store</strong> your scanned URLs, pasted SMS/WhatsApp messages, selected screenshots, or
+          Family Guard PIN on any server.
         </div>
 
-        <h2>1. Data We Collect</h2>
+        <h2>1. Data We Collect &amp; Subscription Validation</h2>
         <p>
-          <strong>We collect zero personal data.</strong> TrueURL does not require an account, does not
-          communicate with any backend server or cloud database, and includes no third-party analytics,
-          crash trackers, or advertising SDKs.
+          TrueURL does not require an account, does not include third-party analytics or crash trackers,
+          and contains zero advertising SDKs. <strong>We collect zero scanned URLs, messages, photos, or
+          personal identity data.</strong>
+        </p>
+        <p>
+          If you purchase an optional <strong>TrueURL Pro</strong> subscription, only an <em>anonymous
+          purchase receipt</em> and an <em>anonymous app-scoped subscription identifier</em> are processed
+          by <strong>Apple App Store / Google Play</strong> and <strong>RevenueCat</strong> strictly to
+          validate and unlock Pro entitlements. This is never linked to your scanned URLs, messages, or personal identity.
         </p>
 
         <h2>2. On-Device Analysis &amp; One-Way Offline Threat Index</h2>
@@ -147,7 +172,9 @@
         </p>
         <ul>
           <li><strong>Scan History:</strong> Your recent local scan results, which can be disabled anytime via <em>Save Scan History</em> in Settings or permanently wiped in one tap from the History screen.</li>
-          <li><strong>Preferences:</strong> Language selection (TR/EN/DE/ES/AR/Auto), appearance theme (Dark/Light/System), and Link Guard preferences.</li>
+          <li><strong>Preferences:</strong> Language selection (TR/EN/DE/ES/AR/Auto), appearance theme (Dark/Light/System), Large Text mode, and Link Guard preferences.</li>
+          <li><strong>Family Guard PIN:</strong> Your 4-digit PIN is never stored in plaintext — only a salted local hash stays on your device.</li>
+          <li><strong>Local Pro Cache &amp; Daily Counter:</strong> Your cached local Pro entitlement state and daily Safe X-Ray counter.</li>
         </ul>
 
         <h2>4. Clipboard Access</h2>
@@ -158,15 +185,24 @@
           anytime in Settings.
         </p>
 
-        <h2>5. Camera Permission (Offline QR &amp; Camera URL OCR)</h2>
+        <h2>5. Camera &amp; Photo Library Permissions (Offline QR &amp; OCR)</h2>
         <p>
           Camera access is used strictly on-device when you open the <strong>QR Camera</strong> or
           <strong>Camera URL</strong> feature and grant permission, solely to decode QR codes or read printed/on-screen
-          URLs offline via on-device OCR. No photos or video frames are ever saved, stored, or transmitted to any
-          server, and microphone/audio recording permission is never requested.
+          URLs offline via on-device OCR. <strong>Photo Library</strong> access is used solely when you choose a
+          single screenshot via the Pro <em>"Select from Gallery"</em> feature to inspect URLs offline on-device.
+          No photos or video frames are ever saved, copied, or transmitted to any server, and microphone/audio
+          recording permission is never requested.
         </p>
 
-        <h2>6. User-Initiated Checks (RDAP / Safe X-Ray / WHOIS / SSL / Browser)</h2>
+        <h2>6. iPhone Automatic SMS Filter (ILMessageFilterExtension)</h2>
+        <p>
+          On iPhone, the optional <strong>TrueURL SMS Filter</strong> runs 100% locally via Apple's
+          <code>ILMessageFilterExtension</code> framework and local App Group storage. Zero SMS text, sender
+          numbers, or message metadata ever leave your device.
+        </p>
+
+        <h2>7. User-Initiated Checks (RDAP / Safe X-Ray / WHOIS / SSL / Browser)</h2>
         <p>
           Only when you explicitly tap an optional inspection button does TrueURL run an on-demand Domain Age
           (RDAP) lookup, a zero-JS / zero-cookie <em>Safe X-Ray</em> preview, or open an external lookup page
@@ -174,13 +210,13 @@
           are governed by their own privacy policies.
         </p>
 
-        <h2>7. Children's Privacy</h2>
+        <h2>8. Children's Privacy</h2>
         <p>
-          Because TrueURL collects no personal information from any user, we do not knowingly collect or
-          process any data from children under 13 (or the applicable age of digital consent).
+          Because TrueURL collects no personal information or message contents from any user, we do not knowingly
+          collect or process any data from children under 13 (or the applicable age of digital consent).
         </p>
 
-        <h2>8. Policy Updates &amp; Contact</h2>
+        <h2>9. Policy Updates &amp; Contact</h2>
         <p>
           Any future updates to this Privacy Policy will be posted on this page with an updated revision date.
           For privacy questions or inquiries, please contact:
@@ -193,20 +229,25 @@
         <h1>Datenschutzerklärung</h1>
         <div class="doc-meta">
           App: <strong>TrueURL</strong> • Entwicklerkontakt:
-          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Letzte Aktualisierung: 10. Dezember 2026
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Letzte Aktualisierung: 27. Dezember 2026
         </div>
 
         <div class="callout-safe">
           <strong>Kurzfassung:</strong> TrueURL arbeitet zu 100 % offline. Wir <strong>erheben, übertragen,
-          verkaufen oder speichern niemals</strong> Ihre personenbezogenen Daten, eingefügten SMS-/WhatsApp-Nachrichten
-          oder analysierten URLs auf einem Server.
+          verkaufen oder speichern niemals</strong> Ihre geprüften URLs, SMS-/WhatsApp-Nachrichten, gewählten
+          Screenshots oder Ihre Familienschutz-PIN auf einem Server.
         </div>
 
-        <h2>1. Welche Daten wir erheben</h2>
+        <h2>1. Welche Daten wir erheben &amp; Abo-Validierung</h2>
         <p>
-          <strong>Wir erheben keinerlei personenbezogene Daten.</strong> TrueURL erfordert kein Benutzerkonto,
-          kommuniziert mit keinem Backend-Server oder einer Cloud-Datenbank und enthält keine Analyse-,
-          Crash-Tracking- oder Werbe-SDKs von Drittanbietern.
+          TrueURL erfordert kein Benutzerkonto und enthält keine Analyse-, Crash-Tracking- oder Werbe-SDKs von
+          Drittanbietern. <strong>Es werden keine geprüften URLs, Nachrichten, Fotos oder Identitätsdaten erhoben.</strong>
+        </p>
+        <p>
+          Bei einem optionalen <strong>TrueURL Pro</strong>-Abonnement werden ausschließlich ein <em>anonymer
+          Kaufbeleg</em> und eine <em>anonyme App-bezogene Abo-Kennung</em> über <strong>Apple App Store /
+          Google Play</strong> und <strong>RevenueCat</strong> verarbeitet, um Ihren Pro-Status freizuschalten.
+          Eine Verknüpfung mit geprüften Links, Nachrichten oder Ihrer Person erfolgt niemals.
         </p>
 
         <h2>2. Lokale Analyse &amp; Einweg-Bedrohungsindex</h2>
@@ -224,7 +265,9 @@
         </p>
         <ul>
           <li><strong>Scan-Verlauf:</strong> Ihre letzten lokalen Prüfergebnisse (kann in den Einstellungen über <em>Scan-Verlauf speichern</em> deaktiviert oder im Verlauf mit einem Tipp dauerhaft gelöscht werden).</li>
-          <li><strong>App-Einstellungen:</strong> Sprachauswahl (TR/EN/DE/ES/AR/Auto), Erscheinungsbild (Dunkel/Hell/System) sowie Ihre Link-Schutz-Optionen.</li>
+          <li><strong>App-Einstellungen:</strong> Sprachauswahl (TR/EN/DE/ES/AR/Auto), Erscheinungsbild (Dunkel/Hell/System), Großtext-Modus sowie Ihre Link-Schutz-Optionen.</li>
+          <li><strong>Familienschutz-PIN:</strong> Ihre 4-stellige PIN wird niemals im Klartext gespeichert, sondern ausschließlich als gesalzener lokaler Hash.</li>
+          <li><strong>Lokaler Pro-Cache &amp; Tageszähler:</strong> Zwischengespeicherter lokaler Pro-Status und täglicher Safe X-Ray-Zähler.</li>
         </ul>
 
         <h2>4. Zugriff auf die Zwischenablage</h2>
@@ -235,27 +278,36 @@
           in den Einstellungen abschalten.
         </p>
 
-        <h2>5. Kamerazugriff (Offline-QR- &amp; Kamera-URL-OCR)</h2>
+        <h2>5. Kamera- &amp; Fotomediathek-Zugriff (Offline-QR &amp; OCR)</h2>
         <p>
           Der Kamerazugriff wird ausschließlich lokal genutzt, wenn Sie <strong>QR-Kamera</strong> oder
           <strong>Kamera-URL</strong> öffnen, um QR-Codes oder gedruckte/Bildschirm-URLs per Offline-OCR
-          auszulesen. Fotos werden weder gespeichert noch übertragen; Mikrofonrechte werden nicht angefordert.
+          auszulesen. Der Zugriff auf die <strong>Fotomediathek</strong> erfolgt ausschließlich für die Pro-Funktion
+          <em>„Aus Galerie wählen“</em>, um einen einzelnen ausgewählten Screenshot lokal auf dem Gerät auszulesen.
+          Fotos werden weder gespeichert noch übertragen; Mikrofonrechte werden nicht angefordert.
         </p>
 
-        <h2>6. Vom Nutzer ausgelöste Prüfungen (RDAP / Röntgen-Check / WHOIS / Browser)</h2>
+        <h2>6. Automatischer iPhone-SMS-Filter (ILMessageFilterExtension)</h2>
+        <p>
+          Auf dem iPhone arbeitet der optionale <strong>TrueURL-SMS-Filter</strong> über Apples
+          <code>ILMessageFilterExtension</code> und lokalen App-Group-Speicher zu 100 % auf dem Gerät.
+          Keine SMS-Inhalte oder Absenderdaten verlassen jemals Ihr Smartphone.
+        </p>
+
+        <h2>7. Vom Nutzer ausgelöste Prüfungen (RDAP / Röntgen-Check / WHOIS / Browser)</h2>
         <p>
           Nur wenn Sie aktiv darauf tippen, führt TrueURL eine optionale Domain-Alter-Prüfung (RDAP), einen
           <em>Röntgen-Check</em> ohne JavaScript/Cookies aus oder öffnet externe Prüfseiten (WHOIS, SSL,
           VirusTotal, Trustpilot) in Ihrem Browser.
         </p>
 
-        <h2>7. Datenschutz für Kinder</h2>
+        <h2>8. Datenschutz für Kinder</h2>
         <p>
-          Da TrueURL von keinem Nutzer personenbezogene Daten erhebt, werden auch keine Daten von Kindern unter
-          13 Jahren (bzw. dem jeweils geltenden digitalen Mindestalter) erhoben oder verarbeitet.
+          Da TrueURL von keinem Nutzer personenbezogene Daten oder Nachrichteninhalte erhebt, werden auch keine
+          Daten von Kindern unter 13 Jahren (bzw. dem jeweils geltenden digitalen Mindestalter) verarbeitet.
         </p>
 
-        <h2>8. Änderungen &amp; Kontakt</h2>
+        <h2>9. Änderungen &amp; Kontakt</h2>
         <p>
           Aktualisierungen dieser Datenschutzerklärung werden auf dieser Seite mit neuem Änderungsdatum
           veröffentlicht. Bei Fragen zum Datenschutz erreichen Sie uns direkt unter:
@@ -268,20 +320,25 @@
         <h1>Política de Privacidad</h1>
         <div class="doc-meta">
           Aplicación: <strong>TrueURL</strong> • Contacto del desarrollador:
-          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Última actualización: 10 de diciembre de 2026
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • Última actualización: 27 de diciembre de 2026
         </div>
 
         <div class="callout-safe">
           <strong>Resumen:</strong> TrueURL funciona 100 % sin conexión. <strong>Nunca recopilamos, transmitimos,
-          vendemos ni almacenamos</strong> tus datos personales, los mensajes de SMS/WhatsApp que pegas ni las URL
-          analizadas en ningún servidor.
+          vendemos ni almacenamos</strong> tus URL analizadas, mensajes de SMS/WhatsApp, capturas seleccionadas
+          ni el PIN del Escudo Familiar en ningún servidor.
         </div>
 
-        <h2>1. Datos que recopilamos</h2>
+        <h2>1. Datos que recopilamos y validación de suscripciones</h2>
         <p>
-          <strong>No recopilamos ningún dato personal.</strong> TrueURL no requiere crear una cuenta, no se conecta
-          a ningún servidor remoto ni base de datos en la nube y no incluye SDK de analítica, seguimiento de fallos
-          ni publicidad de terceros.
+          TrueURL no requiere crear una cuenta y no incluye SDK de analítica, seguimiento de fallos ni publicidad
+          de terceros. <strong>No recopilamos URL escaneadas, mensajes, fotos ni datos de identidad personal.</strong>
+        </p>
+        <p>
+          Si adquieres una suscripción opcional a <strong>TrueURL Pro</strong>, únicamente se procesan un
+          <em>recibo de compra anónimo</em> y un <em>identificador anónimo específico de la app</em> mediante
+          <strong>Apple App Store / Google Play</strong> y <strong>RevenueCat</strong> con el único fin de validar
+          el acceso Pro. Nunca se vinculan con tus enlaces, mensajes ni identidad personal.
         </p>
 
         <h2>2. Análisis local e índice offline unidireccional</h2>
@@ -299,7 +356,9 @@
         </p>
         <ul>
           <li><strong>Historial de análisis:</strong> Resultados recientes guardados localmente (puedes desactivar <em>Guardar historial de análisis</em> en Ajustes o borrarlo permanentemente con un toque desde Historial).</li>
-          <li><strong>Preferencias:</strong> Idioma elegido (TR/EN/DE/ES/AR/Auto), tema visual (Oscuro/Claro/Sistema) y ajustes del Escudo de Enlaces.</li>
+          <li><strong>Preferencias:</strong> Idioma elegido (TR/EN/DE/ES/AR/Auto), tema visual (Oscuro/Claro/Sistema), modo texto grande y ajustes del Escudo de Enlaces.</li>
+          <li><strong>PIN del Escudo Familiar:</strong> El PIN de 4 dígitos nunca se guarda en texto plano; solo se almacena localmente un hash con sal.</li>
+          <li><strong>Caché local Pro y contador diario:</strong> Estado Pro guardado localmente y contador diario de vistas previas Safe X-Ray.</li>
         </ul>
 
         <h2>4. Acceso al portapapeles</h2>
@@ -310,27 +369,36 @@
           desde Ajustes.
         </p>
 
-        <h2>5. Permiso de cámara (QR y lectura OCR de URLs offline)</h2>
+        <h2>5. Permisos de cámara y galería de fotos (QR y OCR offline)</h2>
         <p>
           El acceso a la cámara se usa estrictamente en tu dispositivo al abrir <strong>Cámara QR</strong> o
           <strong>URL cámara</strong> para leer códigos QR o URLs impresas/en pantalla mediante OCR sin conexión.
-          Nunca se guardan ni transmiten fotos y no se solicita permiso de micrófono.
+          El permiso de <strong>Galería de fotos</strong> se utiliza únicamente con la función Pro
+          <em>«Elegir de la galería»</em> para leer offline una sola captura seleccionada. Nunca se guardan ni
+          transmiten fotos y no se solicita permiso de micrófono.
         </p>
 
-        <h2>6. Consultas iniciadas por el usuario (RDAP / Rayos X / WHOIS / Navegador)</h2>
+        <h2>6. Filtro automático de SMS en iPhone (ILMessageFilterExtension)</h2>
+        <p>
+          En iPhone, el <strong>filtro de SMS de TrueURL</strong> opcional funciona 100 % en local mediante
+          <code>ILMessageFilterExtension</code> de Apple y el almacenamiento App Group local. Ningún texto SMS
+          ni remitente sale jamás de tu dispositivo.
+        </p>
+
+        <h2>7. Consultas iniciadas por el usuario (RDAP / Rayos X / WHOIS / Navegador)</h2>
         <p>
           Solo cuando tocas voluntariamente un botón opcional, TrueURL ejecuta la consulta RDAP de antigüedad,
           la vista previa <em>Rayos X seguro</em> sin JavaScript ni cookies, o abre servicios externos (WHOIS,
           SSL, VirusTotal, Trustpilot) en el navegador de tu dispositivo.
         </p>
 
-        <h2>7. Privacidad de menores</h2>
+        <h2>8. Privacidad de menores</h2>
         <p>
-          Dado que TrueURL no recopila información personal de ningún usuario, tampoco recopila ni procesa datos de
-          menores de 13 años (ni de la edad mínima digital aplicable en cada jurisdicción).
+          Dado que TrueURL no recopila información personal ni contenido de mensajes de ningún usuario, tampoco
+          recopila ni procesa datos de menores de 13 años (ni de la edad mínima digital aplicable).
         </p>
 
-        <h2>8. Actualizaciones y contacto</h2>
+        <h2>9. Actualizaciones y contacto</h2>
         <p>
           Cualquier actualización futura de esta Política de Privacidad se publicará en esta misma página con su
           fecha de revisión. Para consultas sobre privacidad, escríbenos a:
@@ -343,18 +411,24 @@
         <h1>سياسة الخصوصية</h1>
         <div class="doc-meta">
           التطبيق: <strong>TrueURL</strong> • تواصل المطور:
-          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • آخر تحديث: 10 ديسمبر 2026
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> • آخر تحديث: 27 ديسمبر 2026
         </div>
 
         <div class="callout-safe">
           <strong>ملخص سريع:</strong> يعمل TrueURL بنسبة 100% بدون إنترنت. نحن <strong>لا نجمع ولا نرسل
-          ولا نبيع ولا نخزن</strong> بياناتك الشخصية أو رسائل SMS/واتساب أو الروابط التي تفحصها على أي خادم أبداً.
+          ولا نبيع ولا نخزن</strong> الروابط المفحوصة أو رسائل SMS/واتساب أو لقطات الشاشة المختارة أو رمز PIN
+          لدرع العائلة على أي خادم أبداً.
         </div>
 
-        <h2>1. البيانات التي نجمعها</h2>
+        <h2>1. البيانات التي نجمعها والتحقق من الاشتراكات</h2>
         <p>
-          <strong>نحن لا نجمع أي بيانات شخصية على الإطلاق.</strong> لا يتطلب TrueURL إنشاء حساب، ولا يتواصل مع
-          أي خادم خارجي أو قاعدة بيانات سحابية، ولا يتضمن أي أدوات تحليلات أو تتبع أعطال أو حزم إعلانات تابعة لجهات خارجية.
+          لا يتطلب TrueURL إنشاء حساب ولا يتضمن أي أدوات تحليلات أو تتبع أعطال أو حزم إعلانات تابعة لجهات خارجية.
+          <strong>لا نجمع أي روابط مفحوصة أو رسائل أو صور أو بيانات هوية شخصية.</strong>
+        </p>
+        <p>
+          عند شراء اشتراك <strong>TrueURL Pro</strong> الاختياري، يتم التحقق من الصلاحية عبر
+          <strong>Apple App Store / Google Play</strong> و<strong>RevenueCat</strong> باستخدام <em>إيصال شراء مجهول</em>
+          و<em>معرّف اشتراك مجهول خاص بالتطبيق</em> فقط، دون ربط ذلك أبداً بالروابط التي تفحصها أو رسائلك أو هويتك.
         </p>
 
         <h2>2. التحليل المحلي وفهرس التهديدات أحادي الاتجاه</h2>
@@ -370,7 +444,9 @@
         </p>
         <ul>
           <li><strong>سجل الفحص:</strong> نتائج فحوصاتك المحلية الأخيرة (يمكن تعطيل <em>حفظ سجل الفحص</em> من الإعدادات أو مسح السجل بالكامل بلمسة واحدة من شاشة السجل).</li>
-          <li><strong>التفضيلات:</strong> اختيار اللغة (AR/TR/EN/DE/ES/تلقائي)، المظهر (داكن/فاتح/النظام)، وإعدادات درع الروابط.</li>
+          <li><strong>التفضيلات:</strong> اختيار اللغة (AR/TR/EN/DE/ES/تلقائي)، المظهر (داكن/فاتح/النظام)، وضع النص الكبير، وإعدادات درع الروابط.</li>
+          <li><strong>رمز PIN لدرع العائلة:</strong> لا يُخزن الرمز المكون من 4 أرقام كنص صريح أبداً؛ بل تُحفظ فقط قيمة التجزئة المحلية المملحة (salted hash).</li>
+          <li><strong>ذاكرة Pro المحلية والعداد اليومي:</strong> حالة Pro المخزنة محلياً وعداد فحص Safe X-Ray اليومي.</li>
         </ul>
 
         <h2>4. الوصول إلى الحافظة (Clipboard)</h2>
@@ -379,26 +455,33 @@
           خيار <em>اكتشاف الحافظة تلقائياً</em>. لا يتم إرسال محتوى الحافظة خارج جهازك مطلقاً ويمكن تعطيل هذا الخيار في أي وقت.
         </p>
 
-        <h2>5. إذن الكاميرا (فحص QR وقراءة الروابط OCR دون إنترنت)</h2>
+        <h2>5. أذونات الكاميرا ومكتبة الصور (QR و OCR دون إنترنت)</h2>
         <p>
           يُستخدم الوصول إلى الكاميرا حصرياً داخل جهازك عند فتح <strong>كاميرا QR</strong> أو
-          <strong>كاميرا URL</strong> لقراءة رموز QR أو الروابط المكتوبة على الورق والشاشات دون إنترنت. لا يتم
-          حفظ أو إرسال أي صور أبداً، ولا يُطلب إذن الميكروفون.
+          <strong>كاميرا URL</strong> لقراءة رموز QR أو الروابط المكتوبة على الورق والشاشات دون إنترنت. كما يُستخدم
+          إذن <strong>مكتبة الصور</strong> فقط عند اختيار لقطة شاشة واحدة عبر ميزة Pro <em>«اختيار من المعرض»</em>
+          لفحصها محلياً دون إنترنت. لا يتم حفظ أو إرسال أي صور أبداً، ولا يُطلب إذن الميكروفون.
         </p>
 
-        <h2>6. الفحوصات الاختيارية بطلب المستخدم (RDAP / الأشعة السينية / WHOIS / المتصفح)</h2>
+        <h2>6. مرشح الرسائل التلقائي على iPhone (ILMessageFilterExtension)</h2>
+        <p>
+          يعمل <strong>مرشح رسائل TrueURL</strong> الاختياري على iPhone محلياً بالكامل عبر إطار
+          <code>ILMessageFilterExtension</code> من Apple وتخزين App Group المحلي. لا يغادر أي نص SMS أو رقم مرسل جهازك مطلقاً.
+        </p>
+
+        <h2>7. الفحوصات الاختيارية بطلب المستخدم (RDAP / الأشعة السينية / WHOIS / المتصفح)</h2>
         <p>
           فقط عند النقر عمداً على زر اختياري، ينفذ TrueURL فحص عمر النطاق (RDAP) أو معاينة
           <em>الأشعة السينية الآمنة</em> دون JavaScript أو ملفات تعريف، أو يفتح صفحات التحقق الخارجية
           (WHOIS، SSL، VirusTotal، Trustpilot) في متصفح جهازك.
         </p>
 
-        <h2>7. خصوصية الأطفال</h2>
+        <h2>8. خصوصية الأطفال</h2>
         <p>
-          نظراً لأن TrueURL لا يجمع أي معلومات شخصية من أي مستخدم، فإننا لا نجمع أو نعالج أي بيانات تخص الأطفال دون سن 13 عاماً.
+          نظراً لأن TrueURL لا يجمع أي معلومات شخصية أو محتوى رسائل من أي مستخدم، فإننا لا نجمع أو نعالج أي بيانات تخص الأطفال دون سن 13 عاماً.
         </p>
 
-        <h2>8. التحديثات والتواصل</h2>
+        <h2>9. التحديثات والتواصل</h2>
         <p>
           سيتم نشر أي تحديث مستقبلي لسياسة الخصوصية هذه على هذه الصفحة. لأي استفسار يتعلق بالخصوصية، يمكنك التواصل معنا مباشرة:
           <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>

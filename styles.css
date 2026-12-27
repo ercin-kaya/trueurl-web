@@ -556,13 +556,16 @@ html[dir="rtl"] .mono-box {
 }
 
 .phones-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 28px;
   align-items: start;
 }
 
 .phone-card {
+  flex: 0 1 320px;
+  max-width: 340px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1143,9 +1146,11 @@ html[dir="rtl"] .mono-box {
   .guide-grid {
     grid-template-columns: 1fr;
   }
-  .cards-grid,
-  .phones-grid {
+  .cards-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+  .phone-card {
+    flex: 0 1 300px;
   }
 }
 
@@ -1153,9 +1158,12 @@ html[dir="rtl"] .mono-box {
   .nav-links {
     display: none;
   }
-  .cards-grid,
-  .phones-grid {
+  .cards-grid {
     grid-template-columns: 1fr;
+  }
+  .phone-card {
+    flex: 1 1 100%;
+    max-width: 380px;
   }
   .doc-card {
     padding: 24px 18px;

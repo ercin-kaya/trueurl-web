@@ -24,7 +24,7 @@
       'hero.ctaScreens': 'Ekranları İncele',
       'hero.ctaPrivacy': 'Gizlilik Politikası',
       'hero.m1': 'Sunucuya Gönderilen Veri',
-      'hero.m2Val': '9 Katman • 630K+',
+      'hero.m2Val': '9 Katman • Günlük İndeks',
       'hero.m2': 'Çevrimdışı Motor & Tehdit İndeksi',
       'hero.m3Val': '5 Dil',
       'hero.m3': 'TR • EN • DE • ES • AR & Reklamsız',
@@ -37,13 +37,13 @@
       'feat.kicker': 'Gelişmiş Çevrimdışı Analiz Motoru',
       'feat.title': 'Oltalama Tuzaklarını Cihaz İçinde Yakalar',
       'feat.sub':
-        'TrueURL 9 katmanlı yapısal analizi ve 630.000+ alan adlık tek yönlü çevrimdışı tehdit indeksini birleştirerek en yeni dolandırıcılık girişimlerini bile saniyesinde durdurur.',
-      'feat.f1t': 'Punycode, Homograph & 630K+ İndeks',
+        'TrueURL 9 katmanlı yapısal analizi ve günlük güncellenen tek yönlü çevrimdışı tehdit indeksini birleştirerek en yeni dolandırıcılık girişimlerini bile saniyesinde durdurur.',
+      'feat.f1t': 'Punycode, Homograph & Günlük İndeks',
       'feat.f1b':
-        'Kiril/Yunan sahte harflerini (xn--), "@" tuzaklarını, doğrudan IP/portları ve 630.000+ alan adlık çevrimdışı tehdit indeksini milisaniyede tarar.',
-      'feat.f2t': 'Kameradan URL (OCR) & Güvenli QR',
+        'Kiril/Yunan sahte harflerini (xn--), "@" tuzaklarını, doğrudan IP/portları ve günlük güncellenen çevrimdışı tehdit indeksini milisaniyede tarar.',
+      'feat.f2t': 'Kamera/Galeri URL (OCR) & Güvenli QR',
       'feat.f2b':
-        'Broşür, afiş veya PC ekranındaki yazılı URL\'leri kamerayla çevrimdışı okur; QR kodlardaki web, arama (tel:), SMS ve açık Wi-Fi tuzaklarını engeller.',
+        'Broşür, PC ekranı veya galeriden seçilen ekran görüntülerindeki (Pro) yazılı URL\'leri çevrimdışı okur; QR kodlardaki web, arama (tel:), SMS ve Wi-Fi tuzaklarını engeller.',
       'feat.f3t': 'Siteye Girmeden Röntgen & Base64',
       'feat.f3b':
         'İsteğe bağlı Siteye Girmeden Röntgen (JS & çerez kapalı) ile gizli yönlendirmeleri ve kredi kartı/şifre formlarını açığa çıkarır; Base64 parametrelerini çözer.',
@@ -53,9 +53,9 @@
       'feat.f5t': 'Marka Taklidi, Bahis & Alışveriş Kontrolü',
       'feat.f5b':
         'SMS sosyal mühendislik tuzaklarını, dönen yasa dışı bahis sitelerini ve sahte e-ticaret reklamlarını yakalar; tek dokunuşla RDAP alan adı yaşı, ETBİS ve Şikayetvar kontrolü sunar.',
-      'feat.f6t': 'Android Link Kalkanı & iOS Share',
+      'feat.f6t': 'SMS Filtresi, Aile Kalkanı & Share',
       'feat.f6b':
-        'Android\'de varsayılan tarayıcı köprüsüyle tıklama öncesi koruma; iPhone\'da sıfır kurulumlu yerleşik "TrueURL Share" uzantısıyla Safari, WhatsApp ve Mesajlar\'dan anında analiz.',
+        'iPhone Otomatik SMS Filtresi (cihaz içi), Android Link Kalkanı, yerleşik "TrueURL Share" ve Pro Aile Kalkanı (4 haneli PIN + Büyük Yazı Modu) ile tam koruma.',
       'guide.kicker': 'Tam Koruma Rehberi',
       'guide.title': 'Android Link Kalkanı & iOS Sıfır Kurulum',
       'guide.sub':
@@ -78,9 +78,9 @@
       'guide.g2s2': 'Ana ekrandan "Kameradan URL" veya alt menüden "QR Kamera" ile yazılı linkleri ve QR kodları anında okuyun.',
       'guide.g2s3': 'Riskli linkleri tek dokunuşla TrueURL görsel güvenlik kartı olarak sevdiklerinize gönderip onları da koruyun.',
       'scr.kicker': 'Mobil Uygulama Arayüzü',
-      'scr.title': 'Android & iOS Deneyimi',
+      'scr.title': 'Solar Obsidian Stüdyo Deneyimi',
       'scr.sub':
-        'Mat Siyah, Siber Turuncu & Saf Beyaz özgün tasarım (varsayılan Açık Tema + Koyu Tema). Tam boy Ultra HD incelemek için herhangi bir ekrana tıklayın.',
+        'Mat Obsidyen Siyah, Siber Turuncu & Saf Beyaz özgün tasarım (iOS & Android v1.2.0). Tam boy Ultra HD incelemek için herhangi bir ekrana tıklayın.',
       'scr.zoom': 'HD Büyüt',
       'lb.prev': '← Önceki',
       'lb.close': 'Kapat (ESC)',
@@ -122,7 +122,7 @@
       'hero.ctaScreens': 'Explore Screens',
       'hero.ctaPrivacy': 'Privacy Policy',
       'hero.m1': 'Data Sent to Servers',
-      'hero.m2Val': '9 Layers • 630K+',
+      'hero.m2Val': '9 Layers • Daily Index',
       'hero.m2': 'Offline Engine & Threat Index',
       'hero.m3Val': '5 Languages',
       'hero.m3': 'TR • EN • DE • ES • AR & Ad-Free',
@@ -135,13 +135,13 @@
       'feat.kicker': 'Advanced Offline Analysis Engine',
       'feat.title': 'Catches Phishing Tricks Purely On-Device',
       'feat.sub':
-        'TrueURL combines a 9-layer structural threat engine with a 630,000+ domain one-way offline threat index to stop zero-day phishing and scam traps in milliseconds.',
-      'feat.f1t': 'Punycode, Homograph & 630K+ Index',
+        'TrueURL combines a 9-layer structural threat engine with a daily-updated one-way offline threat index to stop zero-day phishing and scam traps in milliseconds.',
+      'feat.f1t': 'Punycode, Homograph & Daily Index',
       'feat.f1b':
-        'Decodes Cyrillic/Greek lookalike domains (xn--), "@" traps, raw IPs/ports, and matches a 630,000+ domain offline threat index locally.',
-      'feat.f2t': 'Camera URL OCR & Safe QR Shield',
+        'Decodes Cyrillic/Greek lookalike domains (xn--), "@" traps, raw IPs/ports, and matches a daily-updated offline threat index locally.',
+      'feat.f2t': 'Camera/Gallery OCR & Safe QR Shield',
       'feat.f2b':
-        'Reads printed or on-screen URLs from posters and PC monitors 100% offline via camera OCR, and guards QR codes (web, tel:, SMS, open Wi-Fi).',
+        'Reads printed, PC-screen, or Gallery screenshot URLs (Pro) 100% offline via OCR, and guards QR codes (web, tel:, SMS, open Wi-Fi).',
       'feat.f3t': 'Safe X-Ray Preview & Base64 Unwrapper',
       'feat.f3b':
         'On-demand Safe X-Ray (zero JS & zero cookies) uncovers hidden redirects and card/password forms without opening a browser; decodes Base64 traps.',
@@ -151,9 +151,9 @@
       'feat.f5t': 'Brand Spoof, Gambling & Shopping Check',
       'feat.f5b':
         'Catches SMS social-engineering lures, rotating unlicensed betting mirrors, and fake store ads — with on-demand RDAP domain age and Trustpilot/ScamAdviser checks.',
-      'feat.f6t': 'Android Link Guard & Native iOS Share',
+      'feat.f6t': 'SMS Filter, Family Guard & Share',
       'feat.f6b':
-        'Pre-click Default Browser shield on Android and zero-setup native "TrueURL Share" extension on iPhone for Safari, Messages, and WhatsApp.',
+        'On-device iPhone Automatic SMS Filter, Android Link Guard, zero-setup "TrueURL Share", and Pro Family Guard (4-digit PIN lock + Large Text mode).',
       'guide.kicker': 'Full Protection Guide',
       'guide.title': 'Android Link Guard & Zero-Setup iOS Share',
       'guide.sub':
@@ -176,9 +176,9 @@
       'guide.g2s2': 'Tap "Camera URL" on the home screen or "QR Camera" below to scan printed links and QR codes offline.',
       'guide.g2s3': 'Share branded TrueURL PNG warning cards in 1 tap to alert others before they click.',
       'scr.kicker': 'Mobile App Interface',
-      'scr.title': 'Android & iOS Experience',
+      'scr.title': 'Solar Obsidian Studio Experience',
       'scr.sub':
-        'Signature Matte Black, Cyber Orange & Crisp White design (Light default + Dark mode). Click any screen to inspect in full Ultra HD.',
+        'Signature Obsidian Black, Cyber Orange & Crisp White design (iOS & Android v1.2.0). Click any slide to inspect in full Ultra HD.',
       'scr.zoom': 'Zoom HD',
       'lb.prev': '← Prev',
       'lb.close': 'Close (ESC)',
@@ -220,7 +220,7 @@
       'hero.ctaScreens': 'Ansichten ansehen',
       'hero.ctaPrivacy': 'Datenschutz',
       'hero.m1': 'An Server gesendete Daten',
-      'hero.m2Val': '9 Stufen • 630K+',
+      'hero.m2Val': '9 Stufen • Täglicher Index',
       'hero.m2': 'Offline-Engine & Bedrohungsindex',
       'hero.m3Val': '5 Sprachen',
       'hero.m3': 'TR • EN • DE • ES • AR & Werbefrei',
@@ -233,13 +233,13 @@
       'feat.kicker': 'Fortschrittliche Offline-Analyse',
       'feat.title': 'Erkennt Phishing-Tricks komplett lokal',
       'feat.sub':
-        'TrueURL kombiniert eine 9-stufige Strukturanalyse mit einem lokalen Bedrohungsindex aus über 630.000 Domains, um selbst brandneue Betrugslinks in Millisekunden zu stoppen.',
-      'feat.f1t': 'Punycode, Homograph & 630K+ Index',
+        'TrueURL kombiniert eine 9-stufige Strukturanalyse mit einem täglich aktualisierten lokalen Bedrohungsindex, um selbst brandneue Betrugslinks in Millisekunden zu stoppen.',
+      'feat.f1t': 'Punycode, Homograph & Tagesindex',
       'feat.f1b':
-        'Dekodiert täuschende kyrillische/griechische Zeichen (xn--), "@"-Fallen, IPs/Ports und gleicht über 630.000 schädliche Domains lokal ab.',
-      'feat.f2t': 'Kamera-URL (OCR) & QR-Schutz',
+        'Dekodiert täuschende kyrillische/griechische Zeichen (xn--), "@"-Fallen, IPs/Ports und gleicht den täglich aktualisierten Offline-Bedrohungsindex lokal ab.',
+      'feat.f2t': 'Kamera-/Galerie-OCR & QR-Schutz',
       'feat.f2b':
-        'Liest gedruckte oder Bildschirm-URLs per Offline-OCR mit der Kamera und prüft QR-Codes (Web, Tel:, SMS, offenes WLAN) vor dem Öffnen.',
+        'Liest gedruckte, Bildschirm- oder Galerie-Screenshot-URLs (Pro) per Offline-OCR aus und prüft QR-Codes (Web, Tel:, SMS, offenes WLAN) vor dem Öffnen.',
       'feat.f3t': 'Sicherer Röntgen-Check & Base64',
       'feat.f3b':
         'Prüft Seiten auf Wunsch ohne Browser, JavaScript oder Cookies auf versteckte Weiterleitungen sowie Karten-/Passwortformulare und dekodiert Base64.',
@@ -249,9 +249,9 @@
       'feat.f5t': 'Marken-Check, Glücksspiel & Shop-Schutz',
       'feat.f5b':
         'Erkennt SMS-Social-Engineering, illegale Wett-Spiegel und Fake-Shops — inklusive optionaler RDAP-Alter- und Trustpilot/ScamAdviser-Prüfung.',
-      'feat.f6t': 'Android Link-Schutz & iOS Share',
+      'feat.f6t': 'SMS-Filter, Familienschutz & Share',
       'feat.f6b':
-        'Standard-Browser-Schutz unter Android und native „TrueURL Share“-Erweiterung auf dem iPhone ohne Kurzbefehle-Einrichtung.',
+        'Lokaler automatischer iPhone-SMS-Filter, Android Link-Schutz, natives „TrueURL Share“ und Pro Familienschutz (4-stellige PIN + Großtext-Modus).',
       'guide.kicker': 'Vollständiger Schutz-Leitfaden',
       'guide.title': 'Android Link-Schutz & iOS Sofort-Start',
       'guide.sub':
@@ -274,9 +274,9 @@
       'guide.g2s2': 'Auf dem Startbildschirm „Kamera-URL“ oder unten „QR-Kamera“ für gedruckte Links und QR-Codes öffnen.',
       'guide.g2s3': 'Riskante Links als gebrandete TrueURL-PNG-Karte teilen und andere rechtzeitig warnen.',
       'scr.kicker': 'Mobile Benutzeroberfläche',
-      'scr.title': 'Android & iOS Erlebnis',
+      'scr.title': 'Solar Obsidian Studio-Erlebnis',
       'scr.sub':
-        'Eigenständiges Mattschwarz, Cyber-Orange & Reinweiß Design (Standard Hellmodus + Dunkelmodus). Klicke auf eine Ansicht für volle Ultra-HD-Größe.',
+        'Eigenständiges Obsidianschwarz, Cyber-Orange & Reinweiß Design (iOS & Android v1.2.0). Klicke auf eine Ansicht für volle Ultra-HD-Größe.',
       'scr.zoom': 'HD Zoom',
       'lb.prev': '← Zurück',
       'lb.close': 'Schließen (ESC)',
@@ -318,7 +318,7 @@
       'hero.ctaScreens': 'Ver pantallas',
       'hero.ctaPrivacy': 'Privacidad',
       'hero.m1': 'Datos enviados a servidores',
-      'hero.m2Val': '9 Capas • 630K+',
+      'hero.m2Val': '9 Capas • Índice Diario',
       'hero.m2': 'Motor offline e índice de amenazas',
       'hero.m3Val': '5 Idiomas',
       'hero.m3': 'TR • EN • DE • ES • AR y sin anuncios',
@@ -331,13 +331,13 @@
       'feat.kicker': 'Motor avanzado sin conexión',
       'feat.title': 'Detecta trampas de phishing en tu teléfono',
       'feat.sub':
-        'TrueURL combina un motor estructural de 9 capas con un índice offline de más de 630.000 dominios peligrosos para frenar fraudes recién creados en milisegundos.',
-      'feat.f1t': 'Punycode, Homograph e Índice 630K+',
+        'TrueURL combina un motor estructural de 9 capas con un índice offline actualizado diariamente para frenar fraudes recién creados en milisegundos.',
+      'feat.f1t': 'Punycode, Homograph e Índice Diario',
       'feat.f1b':
-        'Decodifica caracteres cirílicos/griegos engañosos (xn--), trampas "@", IPs/puertos y comprueba más de 630.000 dominios maliciosos localmente.',
-      'feat.f2t': 'URL por cámara (OCR) y QR seguro',
+        'Decodifica caracteres cirílicos/griegos engañosos (xn--), trampas "@", IPs/puertos y comprueba el índice offline actualizado diariamente en local.',
+      'feat.f2t': 'OCR Cámara/Galería y QR seguro',
       'feat.f2b':
-        'Lee enlaces impresos o en pantalla de PC 100 % offline con la cámara y protege códigos QR de web, llamadas (tel:), SMS y Wi-Fi abierto.',
+        'Lee enlaces impresos, en pantalla o capturas de galería (Pro) 100 % offline y protege códigos QR de web, llamadas (tel:), SMS y Wi-Fi abierto.',
       'feat.f3t': 'Rayos X seguro y decodificador Base64',
       'feat.f3b':
         'Vista previa opcional sin JS ni cookies que revela redirecciones ocultas y formularios de tarjeta o contraseña; decodifica parámetros Base64.',
@@ -347,9 +347,9 @@
       'feat.f5t': 'Suplantación, apuestas y tiendas falsas',
       'feat.f5b':
         'Detecta ingeniería social en SMS, sitios de apuestas sin licencia y tiendas falsas, con consulta RDAP de antigüedad y accesos a Trustpilot/ScamAdviser.',
-      'feat.f6t': 'Escudo Android e iOS TrueURL Share',
+      'feat.f6t': 'Filtro SMS, Escudo Familiar y Share',
       'feat.f6b':
-        'Escudo pre-clic como navegador predeterminado en Android y extensión nativa "TrueURL Share" en iPhone sin configurar Atajos.',
+        'Filtro automático local de SMS en iPhone, escudo Android, extensión nativa "TrueURL Share" y Escudo Familiar Pro (PIN de 4 dígitos + texto grande).',
       'guide.kicker': 'Guía de Protección Total',
       'guide.title': 'Escudo Android e iOS Sin Configuración',
       'guide.sub':
@@ -372,9 +372,9 @@
       'guide.g2s2': 'Usa "URL cámara" en inicio o "Cámara QR" abajo para leer enlaces impresos y códigos QR offline.',
       'guide.g2s3': 'Comparte tarjetas visuales PNG de TrueURL para avisar a tus contactos antes de que hagan clic.',
       'scr.kicker': 'Interfaz móvil',
-      'scr.title': 'Experiencia Android e iOS',
+      'scr.title': 'Experiencia Solar Obsidian Studio',
       'scr.sub':
-        'Diseño exclusivo Negro Mate, Naranja Cyber y Blanco Puro (Modo Claro por defecto + Oscuro). Toca cualquier pantalla para verla en Ultra HD.',
+        'Diseño exclusivo Negro Obsidiana, Naranja Cyber y Blanco Puro (iOS y Android v1.2.0). Toca cualquier pantalla para verla en Ultra HD.',
       'scr.zoom': 'Ampliar HD',
       'lb.prev': '← Anterior',
       'lb.close': 'Cerrar (ESC)',
@@ -416,7 +416,7 @@
       'hero.ctaScreens': 'استعرض الشاشات',
       'hero.ctaPrivacy': 'سياسة الخصوصية',
       'hero.m1': 'بيانات تُرسل للخوادم',
-      'hero.m2Val': '9 طبقات • +630K',
+      'hero.m2Val': '9 طبقات • فهرس يومي',
       'hero.m2': 'محرك محلي وفهرس تهديدات',
       'hero.m3Val': '5 لغات',
       'hero.m3': 'AR • TR • EN • DE • ES بلا إعلانات',
@@ -429,13 +429,13 @@
       'feat.kicker': 'محرك تحليل متقدم بدون إنترنت',
       'feat.title': 'يكشف حيل التصيد داخل جهازك فوراً',
       'feat.sub':
-        'يجمع TrueURL بين محرك تحليل بنيوي من 9 طبقات وفهرس تهديدات محلي يضم أكثر من 630,000 نطاق خبيث لإيقاف أحدث محاولات الاحتيال خلال أجزاء من الثانية.',
-      'feat.f1t': 'Punycode والأحرف المخادعة وفهرس +630K',
+        'يجمع TrueURL بين محرك تحليل بنيوي من 9 طبقات وفهرس تهديدات محلي محدّث يومياً لإيقاف أحدث محاولات الاحتيال خلال أجزاء من الثانية.',
+      'feat.f1t': 'Punycode والأحرف المخادعة وفهرس يومي',
       'feat.f1b':
-        'يكشف الأحرف السيريلية واليونانية المخادعة (xn--) وفخ "@" وعناوين IP ويطابق أكثر من 630,000 نطاق ضار محلياً.',
-      'feat.f2t': 'قارئ الروابط بالكاميرا (OCR) ودرع QR',
+        'يكشف الأحرف السيريلية واليونانية المخادعة (xn--) وفخ "@" وعناوين IP ويطابق فهرس التهديدات المحلي المحدّث يومياً.',
+      'feat.f2t': 'قارئ الكاميرا والمعرض (OCR) ودرع QR',
       'feat.f2b':
-        'يقرأ الروابط المكتوبة على الأوراق والشاشات بالكاميرا دون إنترنت، ويفحص رموز QR للويب والمكالمات والرسائل وشبكات Wi-Fi.',
+        'يقرأ الروابط من الورق أو الشاشات أو لقطات الشاشة (Pro) دون إنترنت، ويفحص رموز QR للويب والمكالمات والرسائل وWi-Fi.',
       'feat.f3t': 'الأشعة السينية الآمنة وفك Base64',
       'feat.f3b':
         'فحص اختياري دون فتح المتصفح أو تشغيل JS أو الكوكيز لكشف التحويلات المخفية ونماذج البطاقات وكلمات المرور مع فك Base64.',
@@ -445,9 +445,9 @@
       'feat.f5t': 'انتحال العلامات والمراهنات وفحص المتاجر',
       'feat.f5b':
         'يرصد رسائل الاحتيال ومواقع المراهنات غير المرخصة والمتاجر الوهمية مع فحص عمر النطاق RDAP وتقييمات Trustpilot وScamAdviser.',
-      'feat.f6t': 'درع Android وإضافة المشاركة iOS',
+      'feat.f6t': 'مرشح SMS ودرع العائلة والمشاركة',
       'feat.f6b':
-        'حماية قبل النقر كمتصفح افتراضي على Android، وإضافة المشاركة الأصلية "TrueURL Share" على iPhone دون أي إعدادات.',
+        'مرشح SMS محلي تلقائي على iPhone، درع Android، إضافة "TrueURL Share" الأصلية، ودرع العائلة Pro (قفل PIN من 4 أرقام + نص كبير).',
       'guide.kicker': 'دليل الحماية الكاملة',
       'guide.title': 'درع Android ومشاركة iOS دون إعداد',
       'guide.sub':
@@ -470,9 +470,9 @@
       'guide.g2s2': 'استخدم "كاميرا URL" من الرئيسية أو "كاميرا QR" بالأسفل لقراءة الروابط والرموز دون إنترنت.',
       'guide.g2s3': 'شارك بطاقة الأمان المصوّرة بلمسة واحدة لتحذير عائلتك وأصدقائك قبل النقر.',
       'scr.kicker': 'واجهة التطبيق',
-      'scr.title': 'تجربة Android و iOS',
+      'scr.title': 'تجربة Solar Obsidian Studio',
       'scr.sub':
-        'تصميم فاخر بالأسود المطفي والبرتقالي والأبيض النقي (المظهر الفاتح افتراضياً + الداكن). اضغط على أي شاشة لعرضها بدقة Ultra HD كاملة.',
+        'تصميم فاخر بالأسود الأوبسيدي والبرتقالي والأبيض النقي (iOS و Android v1.2.0). اضغط على أي شاشة لعرضها بدقة Ultra HD كاملة.',
       'scr.zoom': 'تكبير HD',
       'lb.prev': 'السابق →',
       'lb.close': 'إغلاق (ESC)',
@@ -500,44 +500,39 @@
 
   var GALLERY_CAPTIONS = {
     tr: [
-      { slug: '1-hero', title: '1. Tıklama. Önce Gerçek Linki Gör.', desc: '%100 reklamsız & çevrimdışı 9 katmanlı tehdit motoru ve 630K+ tehdit indeksi.' },
-      { slug: '2-safe', title: '2. Hepsi Bir Arada Güvenlik', desc: 'QR Kamera Kalkanı, Oltalama Koruması, Marka Taklidi tespiti ve Sıfır Sunucu gizliliği.' },
-      { slug: '3-caution', title: '3. Tuzakları Anında Durdur', desc: 'Sahte banka, kargo, Punycode ve Base64 tuzaklarını 100/100 Yüksek Risk uyarısıyla durdurur.' },
-      { slug: '4-danger', title: '4. Tek Dokunuşla Güvende Kal', desc: 'QR kodları ve tıklanan linkler tarayıcı açılmadan önce anında çevrimdışı denetlenir.' },
-      { slug: '5-intel', title: '5. %100 Reklamsız Koruma', desc: 'Sıfır reklam, uçak modunda bile çalışan motor, QR Kamera ve 5 dil (TR/EN/DE/ES/AR).' },
-      { slug: '6-privacy', title: '6. Verilerin Telefonunda Kalır', desc: '0 Byte sunucu aktarımı, yerel gizli mod ve tek dokunuşla silme garantisi.' },
+      { num: 1, title: '1. Tıklamadan Önce Gerçek Linki Gör', desc: 'Panoramik Solar Obsidian tasarımı, 0–100 risk analizi ve cihaz içi %100 çevrimdışı motor.' },
+      { num: 2, title: '2. Canlı Güvenlik Kontrolleri', desc: 'Sadeleştirilmiş ana ekran, isteğe bağlı Güvenli Röntgen (Safe X-Ray) ve RDAP alan adı yaşı.' },
+      { num: 3, title: '3. Anında Tehdit Uyarısı', desc: 'Yüksek kontrastlı açık/koyu tema ile sahte banka, kargo ve Punycode tuzaklarını saniyesinde durdurun.' },
+      { num: 4, title: '4. iPhone Otomatik SMS Filtresi', desc: 'Mesajlar uygulaması içinde %100 cihaz içi SMS filtreleme ve günlük güncellenen tehdit indeksi.' },
+      { num: 5, title: '5. TrueURL Pro & Aile Kalkanı', desc: 'Sınırsız Güvenli Röntgen, galeriden ekran görüntüsü OCR tarama ve 4 haneli PIN + Büyük Yazı Modu.' },
     ],
     en: [
-      { slug: '1-hero', title: '1. Don\'t Tap. See the Real Link.', desc: '100% ad-free & offline 9-layer phishing engine with 630K+ offline threat index.' },
-      { slug: '2-safe', title: '2. All-in-One Link Protection', desc: 'Safe QR Camera, Phishing Shield, Brand Spoof Detection, and Zero-Server privacy.' },
-      { slug: '3-caution', title: '3. Stop Phishing Traps Instantly', desc: 'Catches fake banking, Punycode homographs, and Base64 traps with a clear 100/100 alert.' },
-      { slug: '4-danger', title: '4. Stay Safe in One Tap', desc: 'QR codes and tapped links are inspected offline before any browser page loads.' },
-      { slug: '5-intel', title: '5. 100% Ad-Free Protection', desc: 'Zero ads, offline engine, Safe QR Camera, WHOIS/SSL shortcuts, and 5 languages.' },
-      { slug: '6-privacy', title: '6. Your Data Stays on Your Phone', desc: '0 bytes sent to servers, local incognito history, and one-tap wipe.' },
+      { num: 1, title: '1. See the Real Link Before You Tap', desc: 'Panoramic Solar Obsidian showcase with 0–100 risk scoring and 100% offline on-device inspection.' },
+      { num: 2, title: '2. Unified Live Security Checks', desc: 'Refined home screen featuring optional Safe X-Ray preview and live RDAP domain age lookup.' },
+      { num: 3, title: '3. Instant High-Risk Alerts', desc: 'High-contrast Light/Dark themes stop fake banking, delivery, and Punycode lures in milliseconds.' },
+      { num: 4, title: '4. iPhone Automatic SMS Filter', desc: '100% on-device Messages filtering powered by a daily-updated offline threat index.' },
+      { num: 5, title: '5. TrueURL Pro & Family Guard', desc: 'Unlimited Safe X-Ray, offline Gallery screenshot OCR, 4-digit PIN lock, and Large Text mode.' },
     ],
     de: [
-      { slug: '1-hero', title: '1. Nicht klicken. Erst den echten Link sehen.', desc: '100 % werbefreie 9-Stufen-Offline-Engine mit über 630K Bedrohungsindex.' },
-      { slug: '2-safe', title: '2. Alles-in-einem Link-Schutz', desc: 'QR-Kamera-Schutz, Phishing-Abwehr, Marken-Check und Null-Server-Privatsphäre.' },
-      { slug: '3-caution', title: '3. Fallen sofort stoppen', desc: 'Entlarvt Fake-Banken, Punycode-Tricks und Base64-Ziele mit klarer 100/100 Warnung.' },
-      { slug: '4-danger', title: '4. Mit einem Tipp sicher bleiben', desc: 'QR-Codes und angetippte Links werden offline vor dem Browserstart geprüft.' },
-      { slug: '5-intel', title: '5. 100 % Werbefreier Schutz', desc: 'Null Werbung, Offline-Engine, QR-Kamera, WHOIS/SSL und 5 Sprachen.' },
-      { slug: '6-privacy', title: '6. Deine Daten bleiben auf deinem Handy', desc: '0 Byte an Server, lokaler Inkognito-Modus und Ein-Tipp-Löschung.' },
+      { num: 1, title: '1. Sieh den echten Link vor dem Klick', desc: 'Solar-Obsidian-Design mit 0–100 Risikowert und 100 % lokaler Offline-Analyse.' },
+      { num: 2, title: '2. Gebündelte Live-Sicherheitsprüfung', desc: 'Aufgeräumter Startbildschirm mit optionalem Safe X-Ray und RDAP-Domainalter-Check.' },
+      { num: 3, title: '3. Sofortige Gefahrenwarnung', desc: 'Kontraststarkes Hell-/Dunkel-Design stoppt Fake-Banking, Paket-SMS und Punycode sofort.' },
+      { num: 4, title: '4. Automatischer iPhone-SMS-Filter', desc: '100 % lokale Nachrichtenfilterung mit täglich aktualisiertem Offline-Bedrohungsindex.' },
+      { num: 5, title: '5. TrueURL Pro & Familienschutz', desc: 'Unbegrenztes Safe X-Ray, Galerie-Screenshot-OCR, 4-stellige PIN und Großtext-Modus.' },
     ],
     es: [
-      { slug: '1-hero', title: '1. No toques. Mira el enlace real.', desc: 'Motor offline de 9 capas 100 % sin anuncios e índice offline de 630K+ amenazas.' },
-      { slug: '2-safe', title: '2. Protección Todo en Uno', desc: 'Cámara QR Segura, Escudo Phishing, Suplantación de Marca y Cero Servidores.' },
-      { slug: '3-caution', title: '3. Frena trampas al instante', desc: 'Detecta bancos falsos, Punycode y enlaces Base64 con alerta clara 100/100.' },
-      { slug: '4-danger', title: '4. Seguro con un toque', desc: 'Los códigos QR y enlaces se inspeccionan offline antes de abrir el navegador.' },
-      { slug: '5-intel', title: '5. Protección 100 % Sin Anuncios', desc: 'Cero anuncios, motor sin conexión, Cámara QR, WHOIS/SSL y 5 idiomas.' },
-      { slug: '6-privacy', title: '6. Tus datos quedan en tu teléfono', desc: '0 bytes enviados a servidores, historial local incógnito y borrado en un toque.' },
+      { num: 1, title: '1. Ve el enlace real antes de tocar', desc: 'Diseño Solar Obsidian con puntuación 0–100 y análisis 100 % offline en el dispositivo.' },
+      { num: 2, title: '2. Controles de seguridad unificados', desc: 'Pantalla principal limpia con Safe X-Ray opcional y antigüedad del dominio RDAP en vivo.' },
+      { num: 3, title: '3. Alertas instantáneas de riesgo', desc: 'Temas claro/oscuro de alto contraste frenan bancos falsos, paquetes y trampas Punycode.' },
+      { num: 4, title: '4. Filtro automático de SMS en iPhone', desc: 'Filtrado 100 % local en Mensajes con índice offline actualizado diariamente.' },
+      { num: 5, title: '5. TrueURL Pro y Escudo Familiar', desc: 'Safe X-Ray ilimitado, OCR de capturas de galería, PIN de 4 dígitos y modo texto grande.' },
     ],
     ar: [
-      { slug: '1-hero', title: '1. لا تنقر. اكشف الرابط الحقيقي أولاً.', desc: 'محرك كشف تصيد محلي من 9 طبقات بدون إنترنت وبلا إعلانات وفهرس +630K.' },
-      { slug: '2-safe', title: '2. حماية شاملة في تطبيق واحد', desc: 'كاميرا QR الآمنة، درع التصيد، كشف انتحال العلامات وخصوصية بلا خوادم.' },
-      { slug: '3-caution', title: '3. أوقف الفخاخ فوراً', desc: 'يكشف البنوك المزيفة وأحرف Punycode وروابط Base64 بتنبيه واضح 100/100.' },
-      { slug: '4-danger', title: '4. ابقَ آمناً بلمسة واحدة', desc: 'يفحص رموز QR والروابط محلياً قبل فتح أي صفحة في المتصفح.' },
-      { slug: '5-intel', title: '5. حماية 100% بدون إعلانات', desc: 'صفر إعلانات، محرك بدون إنترنت، كاميرا QR، أدوات WHOIS/SSL و 5 لغات.' },
-      { slug: '6-privacy', title: '6. بياناتك تبقى في هاتفك فقط', desc: '0 بايت للخوادم، وضع خفي محلي، ومسح السجل بلمسة واحدة.' },
+      { num: 1, title: '1. اكشف الرابط الحقيقي قبل النقر', desc: 'تصميم Solar Obsidian مع تقييم خطورة 0–100 وتحليل محلي 100% بدون إنترنت.' },
+      { num: 2, title: '2. فحوصات أمان مباشرة موحدة', desc: 'واجهة رئيسية مبسطة مع معاينة Safe X-Ray الاختيارية وفحص عمر النطاق RDAP.' },
+      { num: 3, title: '3. تنبيهات فورية عالية الوضوح', desc: 'مظهر فاتح/داكن عالي التباين يوقف روابط البنوك والشحن المزيفة وأحرف Punycode فوراً.' },
+      { num: 4, title: '4. مرشح الرسائل التلقائي على iPhone', desc: 'تصفية محلية 100% داخل تطبيق الرسائل مع فهرس تهديدات محدّث يومياً.' },
+      { num: 5, title: '5. TrueURL Pro ودرع العائلة', desc: 'Safe X-Ray غير محدود، فحص لقطات الشاشة دون إنترنت، قفل PIN من 4 أرقام ونص كبير.' },
     ],
   };
 
@@ -558,7 +553,7 @@
     var caps = GALLERY_CAPTIONS[currentLang] || GALLERY_CAPTIONS.en;
     return caps.map(function (c) {
       return {
-        src: 'screenshots/' + currentPlatform + '-' + currentLang + '-' + c.slug + '.png',
+        src: 'screenshots/studio-' + currentLang + '-' + c.num + '.png',
         title: c.title,
         desc: c.desc,
       };
@@ -579,7 +574,7 @@
       card.className = 'phone-card';
 
       var frame = document.createElement('div');
-      frame.className = 'phone-frame ' + currentPlatform;
+      frame.className = 'phone-frame ios';
       frame.setAttribute('role', 'button');
       frame.setAttribute('tabindex', '0');
       frame.setAttribute('aria-label', item.title);
@@ -760,6 +755,5 @@
     });
 
     applyLang(detectInitialLang());
-    setPlatform('android');
   });
 })();
